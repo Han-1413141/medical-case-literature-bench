@@ -96,7 +96,10 @@ def practice(text, target, table):
         compound = target.get("compound_labels", {})
         expanded = []
         for name in names:
-            key = local.get(name, name)
+            if name in local:
+                key = local[name]
+            else:
+                key = local.get(table.get(name, name), name)
             expanded.extend(compound.get(key, [key]))
         canonical = canonical_set(expanded, table)
         require(len(canonical)==len(expanded), "同一方重复")

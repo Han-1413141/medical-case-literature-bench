@@ -72,6 +72,34 @@ class FullRelease(unittest.TestCase):
         self.assertEqual(grade("knowledge", render("knowledge", "C01.2"), key, {})["exact"], 1)
         self.assertEqual(grade("diagnosis", render("diagnosis", ["甲","乙"]), key, {})["status"], "invalid")
 
+    def test_registered_formula_spellings(self):
+        for target, spellings in (
+            ("射干麻黄汤", ("射乾麻黃湯", "射干麻黃湯")),
+            ("瓜蒌薤白半夏汤", ("栝楼薤白半夏湯", "栝樓薤白半夏湯")),
+        ):
+            key = dict(answer=[target], form="original")
+            for spelling in spellings:
+                with self.subTest(spelling=spelling):
+                    raw = render("practice", [spelling], False)
+                    result = grade("practice", raw, key, self.suite.aliases)
+                    self.assertEqual(result, dict(status="answered", literal=0, exact=1, modified_joint=1))
+
+    def test_registered_spelling_of_case_alias(self):
+        key = self.suite.answers["cf47015554abf8ff3db7"]
+        table = self.suite.aliases
+        traditional = "厚朴生薑半夏甘草人參湯"
+        names = [traditional, "五苓散"]
+        raw = render("practice", names, True)
+        self.assertEqual(grade("practice", raw, key, table),
+                         dict(status="answered", literal=0, exact=1, modified_joint=1))
+        self.assertEqual(grade("practice", raw, dict(key, local_aliases={}), table)["exact"], 0)
+        repeated = render("practice", [*names, "厚姜半甘参汤"], True)
+        self.assertEqual(grade("practice", repeated, key, table)["status"], "invalid")
+
+        # 两种写法分别登记时，各自的逐案别名优先。
+        local = {traditional: "厚姜半甘参汤", table[traditional]: "五苓散"}
+        self.assertEqual(grade("practice", raw, dict(key, local_aliases=local), table)["exact"], 1)
+
     def test_preserve_invalid_submission(self):
         raw = b'{"id":"1","id":"2"}\n'
         with TemporaryDirectory() as t:

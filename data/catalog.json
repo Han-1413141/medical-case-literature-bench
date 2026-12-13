@@ -1,6 +1,6 @@
 {
   "schema": "five-arts/public-1",
-  "name": "中医医案 AI 基准集",
+  "name": "医案与医学文献复现 AI 基准集 · 早期经方与医籍示例",
   "source_version": "实测 0.8.0 / 知识 0.6.0",
   "assessments": [
     {

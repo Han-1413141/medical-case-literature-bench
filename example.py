@@ -26,9 +26,7 @@ def check_one(raw):
     if answer is None:
         return "弃答"
     key = read(DATA / "practice" / "practice-key.json")[EXAMPLE_ID]
-    correct, details = grade("practice", answer, key)
-    if details is not None:
-        return f"本题的事件 F1 为 {details['event_f1']:.4f}"
+    correct, _ = grade("practice", answer, key)
     return "与记录一致" if correct else "与记录不一致"
 
 

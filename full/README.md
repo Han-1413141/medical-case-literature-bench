@@ -2,7 +2,7 @@
 
 **1,198 道开放题全部可下载。** 三套病例实测只评最终选择或判断，两套知识卷核对文献与指定规则。五卷分别统计，禁止相加排名。仅供研究，非个人诊疗或用药建议。
 
-[下载完整 ZIP](https://github.com/Han-1413141/tcm-case-bench/raw/refs/heads/main/downloads/tcm-case-bench-1198.zip) · [全部题面](https://raw.githubusercontent.com/Han-1413141/tcm-case-bench/main/full/questions.jsonl) · [全部答案](answers.jsonl) · [逐题依据](evidence.jsonl) · [来源总目录](bibliography.jsonl) · [校验值](manifest.json) · [旧示例对照](sample-map.jsonl)
+[下载完整 ZIP](https://github.com/Han-1413141/medical-case-literature-bench/raw/refs/heads/main/downloads/tcm-case-bench-1198.zip) · [全部题面](https://raw.githubusercontent.com/Han-1413141/medical-case-literature-bench/main/full/questions.jsonl) · [全部答案](answers.jsonl) · [逐题依据](evidence.jsonl) · [来源总目录](bibliography.jsonl) · [校验值](manifest.json) · [旧示例对照](sample-map.jsonl)
 
 | 任务 | 题量 | 资料数 | 独立分组 | 开发 / 主测 / 来源留出 |
 |---|---:|---:|---:|---|
@@ -66,7 +66,7 @@ python -X utf8 full/score.py score practice test local/mode.jsonl --out local/re
 
 `evidence.jsonl` 登记来源组、证据层级、截止点和定位。病例卷使用独立的文献编号 document，同一文献中不同病例仍各有一个题号。为减少身份关联，公开病例编号与总目录中的 catalog 不直接相连，医家、出版署名和逐案来源对照仅供私下核验。知识题保留可直接联结的目录号与依据。临床材料由公开刊物发表，出处指向已有出版页。文献中同名、缩写与跨机构重刊限制了跨来源去重，独立样本按各卷的可区分记录和来源组报告。
 
-`bibliography.jsonl` 汇总 787 份来源，列出发布机构、查阅日期、获取信息和原件散列。个别索引来源仅有规范化文本摘要。来源条款与出版署名见 policy、license_url 和 attribution 链接。原下载文件名含人名时，改用 DOI 或机构入口与文献编号。使用者可打开 attribution 链接核对原刊署名及版权声明。引用书目事实或病例观察，自编中文问题，未打包第三方原文和图像。不同原件的使用条件分别适用。既有[京都大学资料署名](https://github.com/Han-1413141/tcm-case-bench/blob/main/data/knowledge/京都大学图像署名.md)和[国立国会图书馆书目署名](https://github.com/Han-1413141/tcm-case-bench/blob/main/data/knowledge/日本国立国会图书馆书目署名.md)可供核对。
+`bibliography.jsonl` 汇总 787 份来源，列出发布机构、查阅日期、获取信息和原件散列。个别索引来源仅有规范化文本摘要。来源条款与出版署名见 policy、license_url 和 attribution 链接。原下载文件名含人名时，改用 DOI 或机构入口与文献编号。使用者可打开 attribution 链接核对原刊署名及版权声明。引用书目事实或病例观察，自编中文问题，未打包第三方原文和图像。不同原件的使用条件分别适用。既有[京都大学资料署名](https://github.com/Han-1413141/medical-case-literature-bench/blob/main/data/knowledge/京都大学图像署名.md)和[国立国会图书馆书目署名](https://github.com/Han-1413141/medical-case-literature-bench/blob/main/data/knowledge/日本国立国会图书馆书目署名.md)可供核对。
 
 **资料声明**　资料来源为美国疾病控制与预防中心（CDC）。[原课程](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html)在 CDC 网站免费提供。材料的使用、中文独立改写和链接均不意味着 CDC、ATSDR、HHS 或美国政府认可或推荐本项目。见 [CDC 使用条件](https://www.cdc.gov/other/agencymaterials.html)。[SEER Inquiry System](https://seer.cancer.gov/seer-inquiry/) 由美国国家癌症研究所（National Cancer Institute）首发。参见 [NCI 使用条件](https://www.cancer.gov/policies/copyright-reuse)。
 
