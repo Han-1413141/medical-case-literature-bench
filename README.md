@@ -8,6 +8,8 @@
 
 本基准仅供文献研究。答对表示与文献相符，评分不涉及疗效，不能用于诊疗或指导用药。
 
+另设[近现代与现代医学三卷](modern/README.md)，分别核对医家实际采用的制剂、原刊病例判断和肿瘤登记问题。
+
 ## 本地试一例
 
 下载仓库，在根目录用 Python 3.11 或更高版本运行。无需联网或配置模型。
@@ -24,8 +26,11 @@ python -X utf8 example.py --check
 | --- | --- | ---: |
 | [医案回顾](data/practice/questions.jsonl) | 还原本次就诊中医家实际选用的方剂 | 25 例 |
 | [医籍知识](data/knowledge/questions.jsonl) | 核对古籍的版本、卷数和馆藏记录 | 18 题 |
+| [经验方与制剂](modern/formulas/questions.jsonl) | 复现记录中的制剂全名，供试跑 | 1 例 |
+| [现代医学病例](modern/diagnosis/questions.jsonl) | 复现原刊最终诊断，按证据分层 | 17 例 |
+| [现代医学知识](modern/knowledge/questions.jsonl) | 按指定年度的登记规则判断 | 7 题 |
 
-25 例来自 23 篇允许改编的论文。公开的病例摘要均为成年案例，年龄按区间呈现。研究版共有 738 例医案和 224 道知识题，完整研究卷和原始病历不随仓库发布。
+原医案卷的 25 例来自 23 篇允许改编的论文。另有 18 例近现代与现代医学病例，均为独立的成年病例摘要。所有病例按年龄段呈现。研究版分别有经方医案 738 例、经验方与制剂 64 例、现代病例 98 例、医籍知识 224 题、现代医学知识 74 题。完整研究卷与原始病历不随仓库发布。
 
 ## 用自己的模型答题
 
@@ -35,6 +40,8 @@ python -X utf8 example.py --check
 python -X utf8 score.py practice answers.jsonl
 ```
 
-研究版用文字相似度查找相近医案的程序，在 349 道测试题中答对了 14 道。公开的 25 例另行计分，比较模型时请使用同一份卷。
+新三卷使用独立的[作答格式、评分器与研究报告](modern/README.md)。在仓库根目录执行 `python -X utf8 modern/score.py --check` 可检查三卷文件。每卷独立计分。
+
+经方研究版用文字相似度查找相近医案的程序，在 349 道测试题中答对了 14 道。公开的 25 例另行计分，比较模型时请使用同一份卷。
 
 [作答方法、研究结果和署名](GUIDE.md) · [医案研究报告](data/practice/report.json) · [医籍资料目录](data/knowledge/bibliography.json) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)

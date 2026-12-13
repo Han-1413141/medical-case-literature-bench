@@ -1,0 +1,263 @@
+{
+  "samples": 74,
+  "documents": 40,
+  "clusters": 35,
+  "distinct_targets": 53,
+  "levels": {
+    "官方课程答案": 40,
+    "官方登记裁定": 34
+  },
+  "split": {
+    "holdout": 40,
+    "test": 27,
+    "dev": 7
+  },
+  "version": "0.2.0",
+  "scope": "完整研究版的离线程序首答。公开回放卷另行计分。",
+  "baselines": {
+    "test": {
+      "abstain": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 27,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "constant": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 27,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "sample": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 27,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "limited": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 27,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "tfidf": {
+        "all": {
+          "n": 27,
+          "hits": 1,
+          "literal_hits": 1,
+          "exact": 0.037037037037037035,
+          "answered": 27,
+          "coverage": 1.0,
+          "conditional": 0.037037037037037035,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "permuted": {
+        "all": {
+          "n": 27,
+          "hits": 1,
+          "literal_hits": 1,
+          "exact": 0.037037037037037035,
+          "answered": 27,
+          "coverage": 1.0,
+          "conditional": 0.037037037037037035,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "selective": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 27,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "arithmetic": {
+        "all": {
+          "n": 27,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 27,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "holdout": {
+      "abstain": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 40,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "constant": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 40,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "sample": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 40,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "limited": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 40,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "tfidf": {
+        "all": {
+          "n": 40,
+          "hits": 2,
+          "literal_hits": 2,
+          "exact": 0.05,
+          "answered": 40,
+          "coverage": 1.0,
+          "conditional": 0.05,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "permuted": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 40,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "selective": {
+        "all": {
+          "n": 40,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 40,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "arithmetic": {
+        "all": {
+          "n": 40,
+          "hits": 4,
+          "literal_hits": 4,
+          "exact": 0.1,
+          "answered": 4,
+          "coverage": 0.1,
+          "conditional": 1.0,
+          "abstain": 36,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      }
+    }
+  }
+}

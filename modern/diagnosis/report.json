@@ -1,0 +1,602 @@
+{
+  "samples": 98,
+  "documents": 92,
+  "clusters": 91,
+  "distinct_targets": 94,
+  "levels": {
+    "原刊裁定": 11,
+    "病理": 49,
+    "综合": 21,
+    "独立检验": 4,
+    "影像": 9,
+    "遗传": 3,
+    "术中所见": 1
+  },
+  "split": {
+    "test": 51,
+    "holdout": 34,
+    "dev": 13
+  },
+  "version": "0.2.0",
+  "scope": "完整研究版的离线程序首答。公开回放卷另行计分。",
+  "baselines": {
+    "test": {
+      "abstain": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 51,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 43,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 8,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "constant": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 51,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 43,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "sample": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 51,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 43,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "limited": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 51,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 43,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "tfidf": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 51,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 43,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "permuted": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 51,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 43,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "selective": {
+        "all": {
+          "n": 51,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 7,
+          "coverage": 0.13725490196078433,
+          "conditional": 0.0,
+          "abstain": 44,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 43,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 7,
+          "coverage": 0.16279069767441862,
+          "conditional": 0.0,
+          "abstain": 36,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 8,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 8,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "holdout": {
+      "abstain": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 34,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 33,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 1,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "constant": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 34,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 33,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 1,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "sample": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 34,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 33,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 1,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "limited": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 34,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 33,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 1,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "tfidf": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 34,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 33,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 1,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "permuted": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 34,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 33,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 1,
+          "coverage": 1.0,
+          "conditional": 0.0,
+          "abstain": 0,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      },
+      "selective": {
+        "all": {
+          "n": 34,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 4,
+          "coverage": 0.11764705882352941,
+          "conditional": 0.0,
+          "abstain": 30,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "primary": {
+          "n": 33,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 4,
+          "coverage": 0.12121212121212122,
+          "conditional": 0.0,
+          "abstain": 29,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        },
+        "author_only": {
+          "n": 1,
+          "hits": 0,
+          "literal_hits": 0,
+          "exact": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "conditional": null,
+          "abstain": 1,
+          "missing": 0,
+          "errors": 0,
+          "invalid": 0
+        }
+      }
+    }
+  }
+}

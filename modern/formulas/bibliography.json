@@ -1,0 +1,26 @@
+{
+  "PMC13391950": {
+    "title": "Case Report: Induction of labor and postpartum management for fetal cardiac rhabdomyoma: a genetic etiology-based analysis of three cases",
+    "credit": [
+      "Liu, Xinying",
+      "Fu, Hongwei",
+      "Ren, Qinggui",
+      "Shu, Hua",
+      "Wu, Guanchen",
+      "Xu, Huiming",
+      "Feng, Xueqin"
+    ],
+    "publisher": "Frontiers in Pediatrics",
+    "year": 2026,
+    "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391950/",
+    "accessed_at": "2026-12-13T10:43:24+08:00",
+    "sha256": "7e14d77074abe93fc1cfaf00120aca76d828dd7e221d5e84089bd982fb94ab2a",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13391950.1/PMC13391950.1.xml",
+    "selector": "jats/body//p",
+    "rights_id": "by40",
+    "doi": "https://doi.org/10.3389/fped.2026.1822341",
+    "copyright": "© 2026 Liu, Fu, Ren, Shu, Wu, Xu and Feng.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+  }
+}

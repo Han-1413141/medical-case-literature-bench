@@ -1,0 +1,80 @@
+{
+  "schema": "yi-reference/public-1",
+  "assessments": [
+    {
+      "task": "formulas",
+      "version": "0.2.0",
+      "study_count": 64,
+      "groups": 41,
+      "splits": {
+        "test": 34,
+        "holdout": 23,
+        "dev": 7
+      },
+      "distributed_questions": 1,
+      "public_replay": 1,
+      "published_sources": 1,
+      "published_groups": 1,
+      "levels": {
+        "直接记名": 1
+      }
+    },
+    {
+      "task": "diagnosis",
+      "version": "0.2.0",
+      "study_count": 98,
+      "groups": 91,
+      "splits": {
+        "test": 51,
+        "holdout": 34,
+        "dev": 13
+      },
+      "distributed_questions": 17,
+      "public_replay": 17,
+      "published_sources": 17,
+      "published_groups": 16,
+      "levels": {
+        "病理": 10,
+        "独立检验": 1,
+        "原刊裁定": 2,
+        "影像": 1,
+        "综合": 3
+      }
+    },
+    {
+      "task": "knowledge",
+      "version": "0.2.0",
+      "study_count": 74,
+      "groups": 35,
+      "splits": {
+        "holdout": 40,
+        "test": 27,
+        "dev": 7
+      },
+      "distributed_questions": 7,
+      "public_replay": 7,
+      "published_sources": 7,
+      "published_groups": 6,
+      "levels": {
+        "官方登记裁定": 7
+      }
+    }
+  ],
+  "sha256": {
+    "formulas/questions.jsonl": "0a2a74b8ca0e89fff15e4c9699aed8199d27712d05fea7409b18a34f96c1c51b",
+    "formulas/practice-key.json": "c50e4f89c10065f3d7693d4b70761205a265f560fe3936106bb0c3399af70cbf",
+    "formulas/bibliography.json": "17dbc4b6d8257a7f1c0a9d068c7d5b8bdc40bd775c0b14c74a7fed94cdf288ca",
+    "formulas/credits.json": "619ed0d771a020b6ff8625a697403c17bd206bfcc2f588f4ebf74d181f5d20b5",
+    "formulas/report.json": "aef97dd973c92195a49d76ddaead6974de8a3b23e922db4d57f08c7ab22e4e04",
+    "diagnosis/questions.jsonl": "1c7adc017c3d327993c83f9f54102ec4fa85da84e67d76dc55e3c108b7c608c8",
+    "diagnosis/practice-key.json": "42aa3e4c4f74aea4819b9a19ae25c05a632d641daf00fe8e11b0088d3a3882d0",
+    "diagnosis/bibliography.json": "8cb046e2bb865f17ef01dc2e98744846b24a18f51a64b1b3e0475c42c9662c3a",
+    "diagnosis/credits.json": "4f99386171eeb565e70591907debf98d2aecc66c5e741e9133716df22352692b",
+    "diagnosis/report.json": "320eacde03b4eae0d642b3292db5700b1915d6dd2d314870fb5f6f20c0958d15",
+    "knowledge/questions.jsonl": "4f8c9b149da476927be7848f1c85f843eb7ffdf3cf87afefb7b3b85691746884",
+    "knowledge/practice-key.json": "fc58326efe7b5c5e9cb31d6e7fa11d87c0805d27c0194af29d31703e1a4a329a",
+    "knowledge/bibliography.json": "d0a9e4180323e02e36873a7347fc9c57fd76955d558592d9a0c3aa36a0a03546",
+    "knowledge/credits.json": "ce2ff0363e4b128e37574db862b485e39607784b8277dcec69168ba207dda1e2",
+    "knowledge/report.json": "c593628cae0493d714fd227ddf02030358e6cd2622248e7de1de78dcf1b7bb9b"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "DX-88eaf1d82e593a65c3": {
+    "answer": "默克尔细胞癌",
+    "aliases": [
+      "梅克尔细胞癌",
+      "Merkel细胞癌",
+      "Merkel cell carcinoma",
+      "MCC",
+      "皮肤默克尔细胞癌"
+    ],
+    "level": "病理"
+  },
+  "DX-389c63b98aac69a9a3": {
+    "answer": "水痘带状疱疹病毒相关脱发",
+    "aliases": [
+      "VZV相关脱发",
+      "水痘带状疱疹病毒感染",
+      "带状疱疹相关脱发",
+      "VZV",
+      "varicella-zoster virus",
+      "VZV-induced alopecia",
+      "水痘-带状疱疹病毒"
+    ],
+    "level": "独立检验"
+  },
+  "DX-747d75dbd0dfe259a2": {
+    "answer": "骨旁骨肉瘤",
+    "aliases": [
+      "富软骨性骨旁骨肉瘤",
+      "软骨丰富型骨旁骨肉瘤",
+      "骨软骨瘤样骨旁骨肉瘤",
+      "骨旁肉瘤",
+      "皮质旁骨肉瘤",
+      "parosteal osteosarcoma",
+      "cartilaginous-rich parosteal osteosarcoma",
+      "osteochondroma-like parosteal osteosarcoma"
+    ],
+    "level": "病理"
+  },
+  "DX-c82d83edc206aca1ac": {
+    "answer": "带状疱疹后腹壁假疝",
+    "aliases": [
+      "带状疱疹后假性腹壁疝",
+      "带状疱疹后腹壁假性疝",
+      "带状疱疹后假性疝",
+      "带状疱疹后假疝",
+      "带状疱疹性腹壁假疝",
+      "postherpetic pseudohernia",
+      "postherpetic abdominal pseudohernia"
+    ],
+    "level": "原刊裁定"
+  },
+  "DX-32d4cda7289638929d": {
+    "answer": "侵袭性系统性肥大细胞增多症",
+    "aliases": [
+      "侵袭性全身性肥大细胞增多症",
+      "侵袭性系统性肥大细胞增生症",
+      "侵袭性系统性肥大细胞病",
+      "侵袭型系统性肥大细胞增多症",
+      "侵袭性系统性肥大细胞增生病",
+      "aggressive systemic mastocytosis",
+      "ASM"
+    ],
+    "level": "病理"
+  },
+  "DX-131982cb7ffae02a33": {
+    "answer": "肢端持续性丘疹性黏液病",
+    "aliases": [
+      "肢端持续性丘疹性黏蛋白沉积症",
+      "肢端持续性丘疹性黏蛋白病",
+      "肢端持久性丘疹性黏液病",
+      "acral persistent papular mucinosis",
+      "APPM"
+    ],
+    "level": "病理"
+  },
+  "DX-e97c2ef8f4b1d38a82": {
+    "answer": "扩张型心肌病",
+    "aliases": [
+      "扩张性心肌病",
+      "扩心病",
+      "扩张型心肌病变",
+      "DCM",
+      "dilated cardiomyopathy"
+    ],
+    "level": "影像"
+  },
+  "DX-ea54a3e0ac8aa77be1": {
+    "answer": "单纯皮肤型寻常型天疱疮",
+    "aliases": [
+      "皮肤型寻常型天疱疮",
+      "仅累及皮肤的寻常型天疱疮",
+      "皮肤局限型寻常型天疱疮",
+      "纯皮肤型寻常型天疱疮",
+      "寻常型天疱疮（单纯皮肤型）",
+      "寻常型天疱疮（仅皮肤受累）",
+      "pemphigus vulgaris (cutaneous-only subtype)",
+      "cutaneous-only pemphigus vulgaris"
+    ],
+    "level": "病理"
+  },
+  "DX-bc078b4bf08d231a1f": {
+    "answer": "淋巴管瘤样卡波西肉瘤",
+    "aliases": [
+      "淋巴管瘤样卡波氏肉瘤",
+      "淋巴管瘤样卡波肉瘤",
+      "淋巴管瘤样卡波西氏肉瘤",
+      "淋巴管瘤样Kaposi肉瘤",
+      "lymphangioma-like Kaposi sarcoma",
+      "lymphangioma-like Kaposi's sarcoma"
+    ],
+    "level": "病理"
+  },
+  "DX-1b151c78ea0cb1c049": {
+    "answer": "古德综合征",
+    "aliases": [
+      "Good综合征",
+      "Good氏综合征",
+      "古德氏综合征",
+      "胸腺瘤伴免疫缺陷综合征",
+      "胸腺瘤伴低丙种球蛋白血症",
+      "Good syndrome",
+      "Good's syndrome"
+    ],
+    "level": "综合"
+  },
+  "DX-ff24204705de5d0899": {
+    "answer": "丘疹坏死性结核疹",
+    "aliases": [
+      "丘疹坏死型结核疹",
+      "坏死性丘疹性结核疹",
+      "papulonecrotic tuberculid",
+      "papulonecrotic tuberculide"
+    ],
+    "level": "原刊裁定"
+  },
+  "DX-6f70b7463aa2c4cfe4": {
+    "answer": "抗中性粒细胞胞质抗体相关性血管炎",
+    "aliases": [
+      "ANCA相关性血管炎",
+      "ANCA相关血管炎",
+      "ANCA阳性血管炎",
+      "MPO-ANCA相关性血管炎",
+      "抗中性粒细胞胞浆抗体相关血管炎",
+      "ANCA-associated vasculitis",
+      "ANCA-positive vasculitis",
+      "AAV"
+    ],
+    "level": "综合"
+  },
+  "DX-e8708795e9130d7594": {
+    "answer": "大笑诱发性晕厥",
+    "aliases": [
+      "大笑性晕厥",
+      "笑性晕厥",
+      "笑诱发晕厥",
+      "大笑诱发晕厥",
+      "大笑诱发的情境性晕厥",
+      "大笑诱发的反射性晕厥",
+      "情境性晕厥",
+      "情景性晕厥",
+      "情境性反射性晕厥",
+      "laughter-induced syncope",
+      "gelastic syncope",
+      "situational syncope"
+    ],
+    "level": "综合"
+  },
+  "DX-28470fe21a5d7080e6": {
+    "answer": "乳腺癌头皮转移",
+    "aliases": [
+      "乳腺癌头皮转移瘤",
+      "乳腺癌转移至头皮",
+      "乳腺癌头皮转移性脱发",
+      "乳腺癌头皮皮肤转移",
+      "Metastatic breast cancer to the scalp",
+      "scalp metastasis from breast cancer"
+    ],
+    "level": "病理"
+  },
+  "DX-503a0c36a5ca4732af": {
+    "answer": "嗜酸性筋膜炎",
+    "aliases": [
+      "嗜酸性粒细胞性筋膜炎",
+      "嗜酸性粒细胞增多性筋膜炎",
+      "嗜酸细胞性筋膜炎",
+      "嗜酸性粒细胞筋膜炎",
+      "舒尔曼病",
+      "Shulman病",
+      "Shulman syndrome",
+      "eosinophilic fasciitis"
+    ],
+    "level": "病理"
+  },
+  "DX-7e3447dff41b0438c0": {
+    "answer": "结节性多动脉炎",
+    "aliases": [
+      "结节性多发性动脉炎",
+      "结节性动脉周围炎",
+      "Polyarteritis nodosa",
+      "PAN"
+    ],
+    "level": "病理"
+  },
+  "DX-dc629ef296069dbe3e": {
+    "answer": "穿通性钙化性弹力纤维病",
+    "aliases": [
+      "穿通性钙化性弹力组织病",
+      "穿通性钙化性弹力纤维变性",
+      "穿透性钙化性弹力纤维病",
+      "脐周穿通性弹力纤维假黄瘤",
+      "脐周穿通性弹性假黄瘤",
+      "脐周穿通性弹力纤维性假黄瘤",
+      "perforating calcific elastosis",
+      "periumbilical perforating pseudoxanthoma elasticum",
+      "PPPXE"
+    ],
+    "level": "病理"
+  }
+}

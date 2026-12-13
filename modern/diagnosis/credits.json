@@ -1,0 +1,178 @@
+{
+  "DX-88eaf1d82e593a65c3": {
+    "source": "PMC10451116",
+    "input": [
+      3,
+      4,
+      6,
+      7
+    ],
+    "outcome": [
+      9
+    ]
+  },
+  "DX-389c63b98aac69a9a3": {
+    "source": "PMC12513322",
+    "input": [
+      1
+    ],
+    "outcome": [
+      12
+    ]
+  },
+  "DX-747d75dbd0dfe259a2": {
+    "source": "PMC11298835",
+    "input": [
+      5,
+      6
+    ],
+    "outcome": [
+      18
+    ]
+  },
+  "DX-c82d83edc206aca1ac": {
+    "source": "PMC12269612",
+    "input": [
+      1
+    ],
+    "outcome": [
+      11
+    ]
+  },
+  "DX-32d4cda7289638929d": {
+    "source": "PMC10686014",
+    "input": [
+      2,
+      5,
+      6
+    ],
+    "outcome": [
+      10
+    ]
+  },
+  "DX-131982cb7ffae02a33": {
+    "source": "PMC12605864",
+    "input": [
+      1
+    ],
+    "outcome": [
+      12
+    ]
+  },
+  "DX-e97c2ef8f4b1d38a82": {
+    "source": "PMC12998268",
+    "input": [
+      6,
+      7,
+      9
+    ],
+    "outcome": [
+      11
+    ]
+  },
+  "DX-ea54a3e0ac8aa77be1": {
+    "source": "PMC12284301",
+    "input": [
+      1
+    ],
+    "outcome": [
+      12
+    ]
+  },
+  "DX-bc078b4bf08d231a1f": {
+    "source": "PMC12418832",
+    "input": [
+      1
+    ],
+    "outcome": [
+      12
+    ]
+  },
+  "DX-1b151c78ea0cb1c049": {
+    "source": "PMC11460369",
+    "input": [
+      4,
+      6
+    ],
+    "outcome": [
+      11
+    ]
+  },
+  "DX-ff24204705de5d0899": {
+    "source": "PMC12547945",
+    "input": [
+      1
+    ],
+    "outcome": [
+      12
+    ]
+  },
+  "DX-6f70b7463aa2c4cfe4": {
+    "source": "PMC10530312",
+    "input": [
+      2,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "outcome": [
+      14
+    ]
+  },
+  "DX-e8708795e9130d7594": {
+    "source": "PMC12528538",
+    "input": [
+      4,
+      5
+    ],
+    "outcome": [
+      8
+    ]
+  },
+  "DX-28470fe21a5d7080e6": {
+    "source": "PMC12514531",
+    "input": [
+      1,
+      2
+    ],
+    "outcome": [
+      10
+    ]
+  },
+  "DX-503a0c36a5ca4732af": {
+    "source": "PMC10735454",
+    "input": [
+      2,
+      3,
+      4
+    ],
+    "outcome": [
+      5
+    ]
+  },
+  "DX-7e3447dff41b0438c0": {
+    "source": "PMC10530314",
+    "input": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "outcome": [
+      10
+    ]
+  },
+  "DX-dc629ef296069dbe3e": {
+    "source": "PMC12269441",
+    "input": [
+      1
+    ],
+    "outcome": [
+      11
+    ]
+  }
+}

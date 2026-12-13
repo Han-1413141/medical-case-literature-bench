@@ -1,0 +1,121 @@
+{
+  "SEER20260004": {
+    "title": "SEER Inquiry System — 20260004",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2026,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20260004/",
+    "accessed_at": "2026-12-13T11:58:52+08:00",
+    "sha256": "f1addf5d7dd04e3639bdcd1e390d134f81d35f7893cf50d3eee84d292c359b45",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20260004/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20240003": {
+    "title": "SEER Inquiry System — 20240003",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2024,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240003/",
+    "accessed_at": "2026-12-13T12:05:01+08:00",
+    "sha256": "af5332c269e66079aa8c88c9ce6d4a89227b384d41f2b8f6324ab11df9387837",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240003/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20260010": {
+    "title": "SEER Inquiry System — 20260010",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2026,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20260010/",
+    "accessed_at": "2026-12-13T11:59:02+08:00",
+    "sha256": "0de2d0011582a300b3544a0baa0538510111e96715098cbb4a780ad7e7b06490",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20260010/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20240015": {
+    "title": "SEER Inquiry System — 20240015",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2024,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240015/",
+    "accessed_at": "2026-12-13T12:04:20+08:00",
+    "sha256": "5229de01b730fcb4b07feb7c520d62408e087d8a6041b94f2b644f6575d4cf48",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240015/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20250016": {
+    "title": "SEER Inquiry System — 20250016",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2025,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20250016/",
+    "accessed_at": "2026-12-13T11:58:14+08:00",
+    "sha256": "044bfed6e6045867d127b4d4b93d35dcd4e6c02d02a2c03eb39738cbda2d085b",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20250016/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20230079": {
+    "title": "SEER Inquiry System — 20230079",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2023,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20230079/",
+    "accessed_at": "2026-12-13T12:09:58+08:00",
+    "sha256": "4db3470f182af6e26ce4d2c993221ff5b506ea75ad116939f9569849fc44692d",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20230079/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  },
+  "SEER20240016": {
+    "title": "SEER Inquiry System — 20240016",
+    "credit": [
+      "National Cancer Institute",
+      "SEER Program"
+    ],
+    "publisher": "NCI SEER",
+    "year": 2024,
+    "landing": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240016/",
+    "accessed_at": "2026-12-13T12:04:16+08:00",
+    "sha256": "4cfa38eeab606eb34fbb46f5bbf7b209754c8f3def15478fb9064312bfb88d37",
+    "url": "https://seer.cancer.gov/seer-inquiry/inquiry-detail/20240016/?_export=",
+    "selector": "seer-csv",
+    "rights_id": "seer",
+    "terms": "https://www.cancer.gov/policies/copyright-reuse",
+    "change": "按原始登记咨询的适用年份重新编写中文问题，以官方答复为依据。"
+  }
+}
