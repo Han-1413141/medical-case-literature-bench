@@ -1,4 +1,6 @@
-# 近现代经验方、现代医学病例与专业知识
+# 近现代与现代医学三卷的先期示例
+
+[完整五卷](../full/README.md)已经公开。本页的 25 条均包含在完整版中。
 
 [回到总览](../README.md) · [公开文件清单与校验值](catalog.json)
 
@@ -10,7 +12,7 @@
 | [现代医学病例](diagnosis/questions.jsonl) | 17 例 | [题号与段落](diagnosis/credits.json) · [原刊与许可](diagnosis/bibliography.json) | [DX 报告](diagnosis/report.json) |
 | [现代医学知识](knowledge/questions.jsonl) | 7 题 | [题号与字段](knowledge/credits.json) · [官方裁定](knowledge/bibliography.json) | [MK 报告](knowledge/report.json) |
 
-制剂卷公开一例供试跑，不能据此比较模型。病例卷来自 17 篇论文、16 个署名组，15 例有后续检查等客观依据，2 例按原刊作者判断单列。知识卷是美国国家癌症研究所 SEER 登记咨询的 7 道开发题，分属 6 个规则组。三个公开子集均不代表全卷难度。
+制剂卷在此处选一例供试跑，不能据此比较模型。病例卷来自 17 篇论文、16 个署名组，15 例有后续检查等客观依据，2 例按原刊作者判断单列。知识卷是美国国家癌症研究所 SEER 登记咨询的 7 道开发题，分属 6 个规则组。三个公开子集均不代表全卷难度。
 
 ## 本地运行
 
@@ -52,6 +54,6 @@ MF 开发和主测取《中国中医药报》，另留出天津两刊与两种�
 
 各卷 `practice-key.json` 仅含该卷公开答案。按题号查 `credits.json`，再凭来源编号查 `bibliography.json`。原刊以 JATS XML 的正文中全部非空 `p` 段按出现顺序从 1 编号。登记咨询按官方导出字段编号，2 为 Question，3 为 Discussion，4 为 Answer。`input` 与 `outcome` 分别定位已知事实和最终记录，原文同一段可能兼有两者。资料目录列出查阅日期、原文件 SHA-256 和取回链接。
 
-公开病例均为成年人的去标识化中文摘要，原文有出版同意声明。按[署名 4.0 国际许可](https://creativecommons.org/licenses/by/4.0/)列出作者及原刊。整理时按年龄段概述，省去具体身份、日期、图像和后文，另行编写问题。原出版物所涉第三方材料按各自条件使用。其他受限来源、原文、未公开答案与研究轨迹均不随仓库发布。
+公开病例均为成年人的去标识化中文摘要，原文有出版同意声明。按[署名 4.0 国际许可](https://creativecommons.org/licenses/by/4.0/)标明来源。各篇的 attribution_url 指向原刊作者署名及版权声明。整理时按年龄段概述，省去具体身份、日期、图像和后文，另行编写问题。原出版物所涉第三方材料按各自条件使用。受限来源原件、私人署名对照与研究轨迹均不随示例提供。
 
 **资料声明**　资料来源为美国疾病控制与预防中心（CDC）。[原课程](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html)在 CDC 网站免费提供。材料的使用、中文独立改写和链接均不意味着 CDC、ATSDR、HHS 或美国政府认可或推荐本项目。见 [CDC 使用条件](https://www.cdc.gov/other/agencymaterials.html)。[SEER Inquiry System](https://seer.cancer.gov/seer-inquiry/) 由美国国家癌症研究所（National Cancer Institute）首发。参见 [NCI 使用条件](https://www.cancer.gov/policies/copyright-reuse)。

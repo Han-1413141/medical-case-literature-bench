@@ -1,11 +1,6 @@
 {
   "PMC10451116": {
     "title": "Multiple Merkel cell carcinoma: a case report",
-    "credit": [
-      "Omar, Abdullah",
-      "Alassil, Houda",
-      "Alloush, Duha"
-    ],
     "publisher": "Oxford Medical Case Reports",
     "year": 2023,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10451116/",
@@ -15,17 +10,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1093/omcr/omad081",
-    "copyright": "© The Author(s) 2023. Published by Oxford University Press.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10451116/"
   },
   "PMC12513322": {
     "title": "An immunocompromised patient with cicatricial alopecia",
-    "credit": [
-      "Revan, Dominique",
-      "Stoj, Victoria",
-      "Yang, Sherry"
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513322/",
@@ -35,19 +25,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.08.018",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513322/"
   },
   "PMC11298835": {
     "title": "Osteochondroma-like parosteal osteosarcoma: A case highlighting diagnostic challenge and surgical advances",
-    "credit": [
-      "Majd, Naveed",
-      "Theriault, Raminta V.",
-      "Darrow, Morgan A.",
-      "Thorpe, Steven W.",
-      "Chen, Dillon C."
-    ],
     "publisher": "Radiology Case Reports",
     "year": 2024,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298835/",
@@ -57,18 +40,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.radcr.2024.06.045",
-    "copyright": "© 2024 The Authors. Published by Elsevier Inc. on behalf of University of Washington.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298835/"
   },
   "PMC12269612": {
     "title": "Localized postinflammatory hyperpigmentation with abdominal wall protrusion",
-    "credit": [
-      "Conroy, Keavy",
-      "Hanley, Geoffrey",
-      "Ní Raghallaigh, Síona",
-      "Quirke, Michael"
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269612/",
@@ -78,18 +55,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.05.007",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269612/"
   },
   "PMC10686014": {
     "title": "Aggressive systemic mastocytosis with multiple organ involvement: a case report",
-    "credit": [
-      "Iranijam, Effat",
-      "Salimi, Maryam",
-      "Negaresh, Mohammad",
-      "Javanshir, Nima"
-    ],
     "publisher": "Oxford Medical Case Reports",
     "year": 2023,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10686014/",
@@ -99,17 +70,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1093/omcr/omad095",
-    "copyright": "© The Author(s) 2023. Published by Oxford University Press.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10686014/"
   },
   "PMC12605864": {
     "title": "Papular lesions on the forearms in a 56-year-old woman",
-    "credit": [
-      "Öner, Samet",
-      "Avcı, Ceylan",
-      "Lebe, Banu"
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12605864/",
@@ -119,19 +85,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.08.037",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12605864/"
   },
   "PMC12998268": {
     "title": "A Middle‐Aged Man With Pulseless VT and Dual Pathology: Anomalous Left Main Coronary Artery From Right Coronary Cusp With Transseptal Course and Underlying Dilated Cardiomyopathy",
-    "credit": [
-      "Heidari, Amir",
-      "Hashemi, Enssieh",
-      "Jafari Fesharaki, Mehrdad",
-      "Houshmand, Golnaz",
-      "Ghiasvand‐Mohammadkhani, Roghaye"
-    ],
     "publisher": "Clinical Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12998268/",
@@ -141,23 +100,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1002/ccr3.71408",
-    "copyright": "© 2025 The Author(s). Clinical Case Reports published by John Wiley & Sons Ltd.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12998268/"
   },
   "PMC12284301": {
     "title": "Brown patches and erosions with an erythematous base",
-    "credit": [
-      "Swallow, Madisen A.",
-      "Fine, Rebecca",
-      "Deutsch, Alana",
-      "Gehlhausen, Jeffrey",
-      "Turner, Noel",
-      "Cowper, Shawn E.",
-      "Ramachandran, Sarika M.",
-      "Nelson, Caroline A.",
-      "Tomayko, Mary M."
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284301/",
@@ -167,19 +115,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.05.021",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284301/"
   },
   "PMC12418832": {
     "title": "Vesiculobullous eruption in an immunocompromised patient",
-    "credit": [
-      "Truong, Cynthia",
-      "Khalil, Shadi",
-      "Bieber, Amy K.",
-      "Jour, George",
-      "Moshiri, Ata S."
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418832/",
@@ -189,18 +130,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.05.053",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418832/"
   },
   "PMC11460369": {
     "title": "Unusual presentation of cytomegalovirus and varicella-zoster virus infection in a patient with good's syndrome: A case report",
-    "credit": [
-      "Tabarsi, Payam",
-      "Kazemi, Arya",
-      "Hajihashemi, Ali",
-      "Geravandi, Mahsa"
-    ],
     "publisher": "Radiology Case Reports",
     "year": 2024,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11460369/",
@@ -210,20 +145,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.radcr.2024.09.013",
-    "copyright": "© 2024 The Authors. Published by Elsevier Inc. on behalf of University of Washington.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11460369/"
   },
   "PMC12547945": {
     "title": "A painful pustular eruption after initiation of rifampin, isoniazid, pyrazinamide and ethambutol therapy",
-    "credit": [
-      "Fleshner, Lauren",
-      "Atak, Mehmet Fatih",
-      "Jabbour, Austin",
-      "Shulman, Kenneth",
-      "Farabi, Banu",
-      "Marmon, Shoshana"
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12547945/",
@@ -233,20 +160,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.06.017",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12547945/"
   },
   "PMC10530312": {
     "title": "Anti-neutrophil cytoplasmic antibody associated vasculitis of the brain and oral cavity: a case report",
-    "credit": [
-      "Bontempo, D",
-      "Frydrych, A M",
-      "Kujan, O",
-      "Gebauer, D",
-      "Fallon, M",
-      "Panegyres, P K"
-    ],
     "publisher": "Oxford Medical Case Reports",
     "year": 2023,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530312/",
@@ -256,18 +175,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1093/omcr/omad100",
-    "copyright": "© The Author(s) 2023. Published by Oxford University Press.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530312/"
   },
   "PMC12528538": {
     "title": "When Laughter Knocks You Out: A Case of Laughing‐Induced Syncope and a Review of the Literature",
-    "credit": [
-      "Abutu, Stephanie",
-      "El‐Din, Mohammad",
-      "Raju, Prashanth",
-      "Antoun, Ibrahim"
-    ],
     "publisher": "Clinical Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12528538/",
@@ -277,20 +190,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1002/ccr3.71297",
-    "copyright": "© 2025 The Author(s). Clinical Case Reports published by John Wiley & Sons Ltd.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12528538/"
   },
   "PMC12514531": {
     "title": "Erythematous scalp papules and alopecia in a middle-aged woman",
-    "credit": [
-      "Fleshner, Lauren",
-      "Atak, Mehmet Fatih",
-      "Roster, Katie",
-      "Pereira, Frederick",
-      "Shulman, Kenneth",
-      "Farabi, Banu"
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12514531/",
@@ -300,20 +205,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.06.036",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12514531/"
   },
   "PMC10735454": {
     "title": "Eosinophilic Fasciitis Presenting as Chronic Nonspecific Symptoms in a Young Adult",
-    "credit": [
-      "Khaleel, Mansour",
-      "Ayyad, Mohammed",
-      "Khalil, Nabil C N",
-      "Tarayrah, Omar",
-      "Tumezeh, Muath",
-      "Bannoura, Sami"
-    ],
     "publisher": "Oxford Medical Case Reports",
     "year": 2023,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10735454/",
@@ -323,19 +220,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1093/omcr/omad131",
-    "copyright": "© The Author(s) 2023. Published by Oxford University Press.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10735454/"
   },
   "PMC10530314": {
     "title": "Polyarteritis nodosa in a patient with chronic hepatitis B following COVID-19 vaccination: a case report",
-    "credit": [
-      "Abuhammad, Aseel",
-      "Dukmak, Osama N",
-      "Asad, Diya",
-      "Bakri, Izzeddin A",
-      "Attawna, Saed I Y"
-    ],
     "publisher": "Oxford Medical Case Reports",
     "year": 2023,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530314/",
@@ -345,18 +235,12 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1093/omcr/omad092",
-    "copyright": "© The Author(s) 2023. Published by Oxford University Press.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530314/"
   },
   "PMC12269441": {
     "title": "A patient with periumbilical hyperpigmentation and keratotic papules",
-    "credit": [
-      "Hedden, Mallory",
-      "Dugan, Katelyn",
-      "Smith, Emily H.",
-      "Aria, Alexander B."
-    ],
     "publisher": "JAAD Case Reports",
     "year": 2025,
     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269441/",
@@ -366,8 +250,8 @@
     "selector": "jats/body//p",
     "rights_id": "by40",
     "doi": "https://doi.org/10.1016/j.jdcr.2025.05.003",
-    "copyright": "© 2025 The Author(s)",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。"
+    "change": "据原文用中文独立概述。年龄分段，删去具体身份、日期和后文，重编开放题。",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269441/"
   }
 }

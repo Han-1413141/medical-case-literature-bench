@@ -129,10 +129,10 @@
     "body_sha256": "0f1684e310c92dbcf7bcce366ba1f953205f6c6e87d694b7ae689b6045ec0ea5",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10597620.1/PMC10597620.1.xml",
-    "credit": "Sugihara R, Hashimura T, Sakata Y.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10597620/"
   },
   {
     "stable_id": "PMC10739058",
@@ -157,10 +157,10 @@
     "body_sha256": "18374d54f0b6cb5164aea82aeae5109e08df8744ce96fd83b572122ae051fe58",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10822175.1/PMC10822175.1.xml",
-    "credit": "Kato A, Sato N, Hirose Y, Nomoto Y, Ozaki S, Yamaga S, Yabe M.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10822175/"
   },
   {
     "title": "A relatively rare traditional Chinese medicine pattern of primary Sjögren syndrome: A case report.",
@@ -172,10 +172,10 @@
     "body_sha256": "295087a3fc601987da1bc3fe3d24416d287a5310de9cad77099a6b9ef89ccbac",
     "rights_id": "by40",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11018238/fullTextXML",
-    "credit": "Chen Q, Chen X, Zhu Y, Yu X.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018238/"
   },
   {
     "title": "Efficacy of Original Neurofeedback Treatment Method for Brain Fog From COVID-19: A Case Report.",
@@ -187,10 +187,10 @@
     "body_sha256": "4b5bb48cb3bfa935dabf8130fe4d77710dca66c8289238f3781eeb2ba430d28c",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11026996.1/PMC11026996.1.xml",
-    "credit": "Masuko T, Sasai-Masuko H.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11026996/"
   },
   {
     "title": "Outpatient superficial partial-thickness burn care of an elderly patient successfully treated with Eppikajutsuto.",
@@ -202,10 +202,10 @@
     "body_sha256": "614b52464a323fd60a227c5c1277194df1dd265163ecb28045b24c20e9cf83a7",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11065149.1/PMC11065149.1.xml",
-    "credit": "Ishibashi H, Yoshinaga R, Yamada T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11065149/"
   },
   {
     "title": "A Case of Persistent Hiccups Induced by an Enlarging Hepatic Cyst Underneath the Diaphragm.",
@@ -217,10 +217,10 @@
     "body_sha256": "016f075114fe60c67146a757bbb217a4f24896d05906041d4d9e1c1e3c013446",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11094411.1/PMC11094411.1.xml",
-    "credit": "Ando W, Otsuka Y, Otsuka F.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11094411/"
   },
   {
     "title": "A case report of nonsurgical idiopathic normal pressure hydrocephalus differentiated from Alzheimer's dementia: Levetiracetam was effective in symptomatic epilepsy.",
@@ -232,10 +232,10 @@
     "body_sha256": "83dc9b4aee636baedd905b93c610413bc121f743625e8994b1408272f0f18165",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11114388.1/PMC11114388.1.xml",
-    "credit": "Ishida T, Murayama T, Kobayashi S.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11114388/"
   },
   {
     "title": "Successful Management of Uterine Prolapse in Pregnancy: A Case Report of Avoiding a Cervical Laceration by the Reduction of Massive Edema.",
@@ -247,10 +247,10 @@
     "body_sha256": "b9a22293b96046ee2e709ab5ee6569e61ef4bc0d808c5f74dee5900ee8a1aa00",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11179730.1/PMC11179730.1.xml",
-    "credit": "Tachibana D, Hamuro A, Kitada K, Misugi T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11179730/"
   },
   {
     "title": "A Case of Bronchopneumonia Presenting With Persistent Hiccups Successfully Treated With Clonazepam and a Traditional Kampo Medicine.",
@@ -262,10 +262,10 @@
     "body_sha256": "de87ae3943b48bfc5c736ed34ffaf164c6b1523c59a85ac667b2bb03fe6fc99c",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700657.1/PMC11700657.1.xml",
-    "credit": "Yoshida N, Tanaka T, Suzuki Y, Ohashi R, Hitaka M, Ishii S, Yamazaki K, Ohashi Y.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11700657/"
   },
   {
     "title": "Resolution of Symptoms of Suspected Nonatypical Endometrial Hyperplasia Using Herbal Medicine Modified Sihogyeji-Tang Monotherapy: A Case Report with Ultrasound Monitoring.",
@@ -277,10 +277,10 @@
     "body_sha256": "839bfc4994272d5b46ab573f034a104235eb3e4f7b56aac567cd9428f1f7b4a4",
     "rights_id": "by40",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11856214/fullTextXML",
-    "credit": "Cho E, Kim PW, Kim CH, Yang C, Roh S.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856214/"
   },
   {
     "stable_id": "PMC11878727",
@@ -305,10 +305,10 @@
     "body_sha256": "62d9d6e966c635ff8eb36c7531f8a52260a997ead46c86bd4dfc8ef61e9b5d98",
     "rights_id": "by40",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11959206/fullTextXML",
-    "credit": "Shimizu R, Asakawa A, Suzuki H, Amitani M, Kawano K, Amitani H, Hirahara M, Matsushita K, Horikiri Y, Toshimichi O, Nishio Y, Yonemori K.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11959206/"
   },
   {
     "title": "Japanese Traditional Herbal Medicine (Kampo Medicine) Improved Functional Hypothalamic Amenorrhea With Inherited Antithrombin Deficiency.",
@@ -320,10 +320,10 @@
     "body_sha256": "f90609564b7936fdfb623d3f05c31a69341b7384784e7e93a80b071a45efef10",
     "rights_id": "by40",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12123554/fullTextXML",
-    "credit": "Takamura M, Nose Y, Ota Y, Omori M.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12123554/"
   },
   {
     "title": "Life-Threatening Aspiration Pneumonia as a Rare Complication of Postoperative Nausea and Vomiting (PONV) in a Young Patient Following Cardiac Surgery: A Case Report.",
@@ -335,10 +335,10 @@
     "body_sha256": "b0fef052d6ba0d91d850ccccb343aacb1a12a81a2cf45d0bec73f296ba2f164a",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12124326.1/PMC12124326.1.xml",
-    "credit": "Kuratomi H, Idei M, Takaki S, Yokoyama N, Yokose M.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124326/"
   },
   {
     "stable_id": "PMC12177564",
@@ -376,10 +376,10 @@
     "body_sha256": "964265fa649cd04adf25f435b0b53a30215e29142a2edf9f871ab442e97c4119",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12515390.1/PMC12515390.1.xml",
-    "credit": "Kamogashira T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515390/"
   },
   {
     "stable_id": "PMC12740419",
@@ -404,10 +404,10 @@
     "body_sha256": "2ae9ac915889ca93df2b86f2f06185e68381e7e9468ab2b6ca160e5324407838",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12906251.1/PMC12906251.1.xml",
-    "credit": "Sekiya S, Jujo S, Ro S, Okamoto H.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12906251/"
   },
   {
     "stable_id": "PMC13152220",
@@ -458,10 +458,10 @@
     "body_sha256": "c27acfb246f0f4483337f54c3796e77afaa288cdb217fb2e2afd39c2df6af250",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13597426.1/PMC13597426.1.xml",
-    "credit": "Fang R, Hu C, Ren M, Huang J, Yang M.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13597426/"
   },
   {
     "stable_id": "PMC13634951",
@@ -486,10 +486,10 @@
     "body_sha256": "3c6f36509aad7f1073321d35d433a311dbc469b226b91c1477c951bbbdc08ba9",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677123.1/PMC13677123.1.xml",
-    "credit": "Suzuki H, Honda K, Mizoguchi Y, Aoki N, Nishio A, Takeda T, Tsutsumi T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13677123/"
   },
   {
     "title": "Post-COVID-19 ME/CFS: a case report of the treatment and recovery of a 17-year-old high-school student.",
@@ -501,10 +501,10 @@
     "body_sha256": "772a5990377cbc44b7a42ece24fcb1c08cd18d9647b16bdc5d1afc0dc60dfbf0",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821990.1/PMC13821990.1.xml",
-    "credit": "Oka T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821990/"
   },
   {
     "stable_id": "PMC3095185",
@@ -541,10 +541,10 @@
     "body_sha256": "a19dbcb967761df632242ffca1cc48badf6400196d651d3273c482936b318130",
     "rights_id": "by30",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3921956.1/PMC3921956.1.xml",
-    "credit": "Takashi T, Uchida H, Suzuki T, Mimura M.",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3921956/"
   },
   {
     "stable_id": "PMC4352433",
@@ -634,10 +634,10 @@
     "body_sha256": "e0c0229bc7c2144b937e517cf553bc41b4afb97ca1f6b94f334d8c1079fff427",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6032563.1/PMC6032563.1.xml",
-    "credit": "Haruki A, Ishikawa E, Katayama K, Ito T, Hiramoto T, Fujimoto M, Murata T, Ito M.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6032563/"
   },
   {
     "stable_id": "PMC6129063",
@@ -727,10 +727,10 @@
     "body_sha256": "1575a6000bc21ccbc1fb8dcc143199960395d01e9039cefd90b305892b8329b7",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6967251.1/PMC6967251.1.xml",
-    "credit": "Ishikawa R, Ishikawa Y, Kubota T, Shirahama K.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6967251/"
   },
   {
     "stable_id": "PMC7008048",
@@ -781,10 +781,10 @@
     "body_sha256": "c7752f8181d2e8313e42088c631e0bc5c503f553bd348d72df282192997e681b",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7516164.1/PMC7516164.1.xml",
-    "credit": "Hirabayashi T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516164/"
   },
   {
     "title": "A case of iliopsoas hematoma as a complication of tetanus in a patient who did not receive anticoagulant therapy.",
@@ -796,10 +796,10 @@
     "body_sha256": "31fd85ba26bfff405490d89e23f2d1912791000a990371f3b5f6f89ceb6a49cb",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7538845.2/PMC7538845.2.xml",
-    "credit": "Nagasawa H, Muramatsu KI, Takeuchi I, Kushida Y, Jitsuiki K, Shitara J, Ohsaka H, Omori K, Oode Y, Yanagawa Y.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538845/"
   },
   {
     "title": "Biliary atresia in a preterm and extremely low birth weight infant: a case report and literature review.",
@@ -811,10 +811,10 @@
     "body_sha256": "8901675996f9237755887ff36b11cf79adc501aacc7ad9bcd6a0e4f2ee49ba7c",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7736383.1/PMC7736383.1.xml",
-    "credit": "Kawano Y, Yoshimaru K, Uchida Y, Kajihara K, Toriigahara Y, Shirai T, Takahashi Y, Matsuura T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736383/"
   },
   {
     "stable_id": "PMC7990628",
@@ -877,10 +877,10 @@
     "body_sha256": "dff307b483f4e87240c44d5d8c96c4b980e01947386ba506fca23488536f0f17",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8341247.1/PMC8341247.1.xml",
-    "credit": "Seo Y, Jin C, Jang BH, Jeon JP, Lee YS, Yang SB, Jung WS, Moon SK, Cho KH, Kwon S.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8341247/"
   },
   {
     "title": "Medication Overuse Headache Successfully Treated by Three Types of Japanese Herbal Kampo Medicine.",
@@ -892,10 +892,10 @@
     "body_sha256": "c650c9e707ad6d4336c9c31b44c6dfe607cfcc5881fb39c3099367ad1e4588b0",
     "rights_id": "by30",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8405851/fullTextXML",
-    "credit": "Katsuki M, Kawamura S, Kashiwagi K, Koh A.",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8405851/"
   },
   {
     "title": "<i>Sho</i>-Based Kampo Medicine Combined With Assisted Reproductive Technology Is Effective for Refractory Infertility and Early Recurrent Miscarriage: A Case Report.",
@@ -907,10 +907,10 @@
     "body_sha256": "8ae27cdd998d5996814e90d7e7c57bf7c57cc931c05e2bdf28bf046a481c6533",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8598377.1/PMC8598377.1.xml",
-    "credit": "Yoshida-Komiya H, Ami M, Suganuma R, Mitsuma T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8598377/"
   },
   {
     "title": "Case Report: Kampo Medicine for Non-tuberculous Mycobacterium Pulmonary Disease.",
@@ -922,10 +922,10 @@
     "body_sha256": "7546d5d9733210da96f32309ef68d33918646cbc1bd9c2a2c46400eb1668483b",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8601257.1/PMC8601257.1.xml",
-    "credit": "Suzuki T, Uneda K, Aoyagi R, Kobayashi T, Mitsuma T, Nakamoto H.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8601257/"
   },
   {
     "title": "Case Report: Prolonged Anorexia With Nausea Caused by Immune Checkpoint Inhibitors for Malignant Melanoma Treated Using Kampo Medicines Bukuryoingohangekobokuto and Ninjin'yoeito.",
@@ -937,10 +937,10 @@
     "body_sha256": "289d2a3aa9fbcb4df9c8670e8088f8957b04b17674bc603a133e04b6b636dfc3",
     "rights_id": "by40",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9039612.1/PMC9039612.1.xml",
-    "credit": "Takayama S, Arita R, Ishii T.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9039612/"
   },
   {
     "stable_id": "PMC9152866",
@@ -965,10 +965,10 @@
     "body_sha256": "3c102313a910470f0515f0e8c4e4c847478c3682a54f51cc695da15e8a44fa6b",
     "rights_id": "by30",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9236673.1/PMC9236673.1.xml",
-    "credit": "Katsuki M, Kashiwagi K, Kawamura S, Koh A.",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9236673/"
   },
   {
     "stable_id": "PMC9439864",
@@ -992,10 +992,10 @@
     "body_sha256": "1073c640d659b3dce3ea3f90b450cff27e5119c04604c8ab0cb72d1e1a99443d",
     "rights_id": "by30",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9717213.1/PMC9717213.1.xml",
-    "credit": "Sanada Y, Azuma J, Hirano Y, Hasegawa Y, Yamamoto T.",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "policy": "https://europepmc.org/Copyright"
+    "policy": "https://europepmc.org/Copyright",
+    "attribution_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717213/"
   },
   {
     "stable_id": "PMC9979297",
@@ -3667,7 +3667,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "f915825a4bf525fdd3060396a84e546a11763335d2fe1202ded58904e016642f",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/100357839/lowqualitypdf/%E5%9B%BD%E5%8C%BB%E5%A4%A7%E5%B8%88%E6%B4%AA%E5%B9%BF%E7%A5%A5%E8%AF%8A%E6%B2%BB%E6%85%A2%E6%80%A7%E9%98%BB%E5%A1%9E%E6%80%A7%E8%82%BA%E7%97%85%E6%80%A5%E6%80%A7%E5%8A%A0%E9%87%8D%E9%AA%8C%E6%A1%881%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3676,7 +3676,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "492325fbf0e73a7917ea8f003b12ba879350f8f8b20fc07f7af81e579231b226",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/108554619/lowqualitypdf/%E9%92%88%E8%8D%AF%E7%BB%93%E5%90%88%E6%B2%BB%E7%96%97%E6%96%B0%E5%9E%8B%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E6%84%9F%E6%9F%93%E5%90%8E%E5%85%B3%E8%8A%82%E7%96%BC%E7%97%9B%E9%AA%8C%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3685,7 +3685,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "b23056e9201ae095fd27e5cda77fa00b4832f12fa9d7e891504523865bd68fe2",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/120254385/lowqualitypdf/%E7%9F%B3%E5%B2%A9%E6%B8%A9%E9%98%B3%E5%88%A9%E6%B0%B4%E6%B3%95%E6%B2%BB%E7%96%97%E5%BF%83%E8%A1%B0%E7%97%85%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3694,7 +3694,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "5ce004cfba0e68bf8f4b879561aefadbc1859a2b29d48e1b1a7b0e3691f00857",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/126629611/lowqualitypdf/%E6%B8%A9%E9%98%B3%E5%8C%96%E7%98%80%E5%88%A9%E6%B0%B4%E6%B3%95%E6%B2%BB%E7%96%97%E4%B8%AD%E6%9E%A2%E6%80%A7%E5%B0%BF%E5%B4%A9%E7%97%87%E9%AA%8C%E6%A1%88.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3703,7 +3703,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "8bdf36d46e3138feabdca9dd6ecbc60955c0938fb6c25adb7429ef41de95f7d7",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/126856699/lowqualitypdf/%E2%80%9C%E5%81%A5%E8%84%BE%E9%99%A4%E6%B9%BF%EF%BC%8C%E5%85%BB%E8%A1%80%E9%80%9A%E8%84%89%E2%80%9D%E6%B3%95%E6%B2%BB%E7%96%97%E5%B0%8F%E5%84%BF%E9%A1%BD%E5%9B%BA%E6%80%A7%E6%B9%BF%E7%96%B9%E9%AA%8C%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3712,7 +3712,7 @@
     "publisher": "中国中医基础医学杂志",
     "body_sha256": "a21550bb26d1e9078edc708f6a3b50f6d3f9505efe438a9f59b8eeb994478848",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/19769433/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3721,7 +3721,7 @@
     "publisher": "中国中医基础医学杂志",
     "body_sha256": "88a2ea57b774ada8561bedc5e339c11b01f4b118e2c6c910573115f1a88db90e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/19770000/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3730,7 +3730,7 @@
     "publisher": "辽宁中医杂志",
     "body_sha256": "882651e913e6f6e7296ff1a7f6588d44471dd2aee17fe1c16a743796d1f38222",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/19771365/lowqualitypdf/%E6%9D%8E%E5%B9%B3%E7%BB%8F%E6%96%B9%E5%90%88%E7%94%A8%E6%B2%BB%E7%96%97%E4%B9%99%E5%9E%8B%E8%82%9D%E7%82%8E%E7%97%85%E6%AF%92%E6%80%A7%E7%9B%B8%E5%85%B3%E8%82%BE%E7%82%8E%E7%9A%84%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.13192/j.issn.1000-1719.2021.02.010",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3739,7 +3739,7 @@
     "publisher": "天津中医药",
     "body_sha256": "654eaf52b903493e78dab9e94894305dab3292901143e262abbb6c4376f35882",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/19771937/lowqualitypdf/%E9%BB%84%E6%96%87%E6%94%BF%E6%95%99%E6%8E%88%E6%B2%BB%E7%96%97%E6%85%A2%E6%80%A7%E8%82%BE%E7%97%85%E4%B8%B4%E8%AF%81%E7%BB%8F%E9%AA%8C%E4%B8%BE%E9%9A%85.pdf",
+    "url": "https://doi.org/10.11656/j.issn.1672-1519.2021.07.07",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3748,7 +3748,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "23a3fa1b0cdbc98b564bd4e2e208bf8601ba1a662a8dab007639d204581a7d06",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/20436186/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3757,7 +3757,7 @@
     "publisher": "中华中医药杂志",
     "body_sha256": "b1456f4a17d358cc198a8ed47abe8505d59c196d89d77d51775a5ead7c0c483c",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/22193580/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3766,7 +3766,7 @@
     "publisher": "中医杂志",
     "body_sha256": "24d385818d2f69082f7e35a2ecc7f0fc920dfa6163e5f8a700654efc6f99cad8",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/22193731/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3775,7 +3775,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "21a65b769bc5a18977bb22d3fff0aa2eb079b2ddc68c3b09744d1a1215bd59af",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/29501232/lowqualitypdf/%E5%BC%A0%E5%96%9C%E5%A5%8E%E6%95%99%E6%8E%88%E6%B2%BB%E7%96%97%E8%90%A5%E5%85%BB%E4%B8%8D%E8%89%AF%E6%80%A7%E6%B0%B4%E8%82%BF%E7%97%85%E4%BE%8B%E6%8A%A5%E5%91%8A1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3784,7 +3784,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "cbfb9e51d855f9650810c6613a37a2ca8d0108ccf7ea2644a524520ed596223a",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/29640650/lowqualitypdf/%E4%B8%AD%E8%8D%AF%E6%B2%BB%E7%96%97%E5%84%BF%E7%AB%A5%E4%B8%8D%E6%98%8E%E5%8E%9F%E5%9B%A0%E5%8F%8D%E5%A4%8D%E9%AB%98%E7%83%AD%E6%A1%88%E4%BE%8B1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3793,7 +3793,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "7c3010af57a4bc7a778f8fe46fad0bbe2b4cca5a444bfcb2a8b69d300f03fc94",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/29640673/lowqualitypdf/%E5%BC%A0%E4%B8%BD%E9%9C%9E%E8%BF%90%E7%94%A8%E4%B9%8C%E6%A2%85%E4%B8%B8%E6%B2%BB%E7%96%97%E8%A7%86%E7%A5%9E%E7%BB%8F%E7%82%8E%E4%B8%80%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3802,7 +3802,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "7a59191c90871cad7daac567be9f9744f4f1624a30b198755576824b9df793a4",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/29902804/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3811,7 +3811,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "33f97a1120a4152cb2cd6df419373e4c45c0cf94533812347cc6c013ee986136",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/31454366/lowqualitypdf/%E6%9F%B4%E8%83%A1%E6%A1%82%E6%9E%9D%E6%B1%A4%E5%90%88%E8%A1%A5%E4%B8%AD%E7%9B%8A%E6%B0%94%E6%B1%A4%E5%8A%A0%E5%87%8F%E6%96%B9%E6%B2%BB%E7%96%97%E5%85%8D%E7%96%AB%E6%80%A7%E8%A1%80%E5%B0%8F%E6%9D%BF%E5%87%8F%E5%B0%91%E7%97%87%E5%90%88%E5%B9%B6%E6%A1%A5%E6%9C%AC%E7%94%B2%E7%8A%B6%E8%85%BA%E7%82%8E%E9%AA%8C%E6%A1%88%E4%B8%80%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3820,7 +3820,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "b589ecf35d184ab059cc6c634e68c685c8b8f8d2e76003cf6ae5cfdabad53c40",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32140924/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3829,7 +3829,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "5d65d20bd2564fd9347ef2c24973f607af77641e14c9e20ea642830f3e23853b",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32141100/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3838,7 +3838,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "2c868a811b2b9bc20518e79b84cd2c97f78c8f414c369c0bc2fe15f7dec5b668",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32141151/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3847,7 +3847,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "edab4333fa5f0a5be464e198520f02252f3809158549ebb9612b972458f58c3b",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32142652/lowqualitypdf/%E5%9B%BD%E5%8C%BB%E5%A4%A7%E5%B8%88%E6%9D%A8%E6%98%A5%E6%B3%A2%E6%95%99%E6%8E%88%E6%B2%BB%E7%96%97%E7%83%AD%E7%97%B9%E5%8C%BB%E6%A1%88%E4%B8%80%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3856,7 +3856,7 @@
     "publisher": "吉林中医药",
     "body_sha256": "f5b8e8f4106eeafa939c1510130a81380a0dd13254693645cb849673960630f3",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32148195/lowqualitypdf/%E4%BB%9D%E5%B0%8F%E6%9E%97%E8%BF%90%E7%94%A8%E7%9F%B3%E8%86%8F%2C%E7%9F%A5%E6%AF%8D%2C%E5%B7%9D%E9%BB%84%E8%BF%9E%E6%B8%85%E8%83%83%E7%83%AD%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.13463/j.cnki.jlzyy.2021.10.007",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3865,7 +3865,7 @@
     "publisher": "世界中医药",
     "body_sha256": "1615e2c2188753e5afed700ec9ee0da770087f4e6663b41cd58e73b0cb8aa9a5",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32176835/lowqualitypdf/%E6%9D%8E%E5%86%80%E6%95%99%E6%8E%88%E8%BF%90%E7%94%A8%E6%9C%A8%E7%93%9C%E4%B8%8E%E7%99%BD%E8%8A%8D%E9%85%8D%E4%BC%8D%E6%B2%BB%E7%96%97%E8%BD%AC%E7%AD%8B%E9%AA%8C%E6%A1%88%E4%B8%BE%E9%9A%85.pdf",
+    "url": "https://doi.org/10.3969/j.issn.1673-7202.2021.06.023",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3874,7 +3874,7 @@
     "publisher": "中国中医基础医学杂志",
     "body_sha256": "48aad345e9e1df6a65631cf0b11ccfe3123485c560a8ca460ad9a77a9e61ee96",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32177229/lowqualitypdf/%E7%8E%8B%E6%9D%BE%E9%BE%84%E6%B2%BB%E7%96%97%E5%A4%9A%E5%B7%B4%E5%8F%8D%E5%BA%94%E6%80%A7%E8%82%8C%E5%BC%A0%E5%8A%9B%E9%9A%9C%E7%A2%8D%E7%9A%84%E6%80%9D%E8%B7%AF%E4%B8%8E%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.19945/j.cnki.issn.1006-3250.2021.09.031",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3883,7 +3883,7 @@
     "publisher": "辽宁中医杂志",
     "body_sha256": "0b827a894cf05c5f50f7d3ffd7e57f775efa91c6cdbb05fce2719799c1855873",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32177856/lowqualitypdf/%E5%90%B4%E7%94%9F%E5%85%83%E6%B2%BB%E7%96%97%E8%82%8C%E7%97%B9%E7%BB%8F%E9%AA%8C%E6%92%B7%E8%A6%81.pdf",
+    "url": "https://doi.org/10.13192/j.issn.1000-1719.2022.07.010",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3892,7 +3892,7 @@
     "publisher": "世界中医药",
     "body_sha256": "4c072155a5916a0ece3fd1a5da55959aae6ca66c6d2e32a0dfe508725e8ca8c2",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32181530/lowqualitypdf/%E7%8E%8B%E7%90%A6%E6%95%99%E6%8E%88%E5%9F%BA%E4%BA%8E%E2%80%9C%E8%82%A4-%E4%BD%93%E7%9B%B8%E5%85%B3%E8%AE%BA%E2%80%9D%E6%B2%BB%E7%96%97%E6%85%A2%E6%80%A7%E8%8D%A8%E9%BA%BB%E7%96%B9%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.3969/j.issn.1673-7202.2021.13.020",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3901,7 +3901,7 @@
     "publisher": "山东中医杂志",
     "body_sha256": "ab8a82a7493c7ccb77d52383b6bfb7d1ade2476b6496b2e2c289b82744637d9e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32182694/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://doi.org/10.16295/j.cnki.0257-358x.2022.09.018",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3910,7 +3910,7 @@
     "publisher": "现代中医临床",
     "body_sha256": "8333d31989e86b18e50ccf70abfd117f3e4db16bab93ae2dd8bf8cbf86787d28",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/32288939/lowqualitypdf/Prof.Wang%20Qingguo%E2%80%99s%20experience%20in%20clinical%20application%20of%20Aconite.pdf",
+    "url": "https://doi.org/10.3969/j.issn.2095-6606.2021.01.008",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3919,7 +3919,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "bf3c046d2ec02b9a0a41b8ec79c21474b374540faf880caddb01f849aba7db2e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/33602474/lowqualitypdf/%E4%BA%94%E8%8B%93%E6%95%A3%E5%8A%A0%E5%91%B3%E6%B2%BB%E7%96%97%E7%AA%81%E5%8F%91%E6%80%A7%E8%80%B3%E8%81%8B1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3928,7 +3928,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "ffb7a8329b63e6cdb0821d2f06a7a7c53a918b35df77bdb007f9373805d443c0",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/34917062/lowqualitypdf/%E7%BB%8F%E6%96%B9%E5%8F%91%E8%B6%8A%E6%B0%B4%E6%B9%BF%E6%B3%95%E6%B2%BB%E7%96%97%E7%96%91%E9%9A%BE%E6%B0%B4%E8%82%BF%E6%A1%88.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3937,7 +3937,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "cef9bb872f538001ffb489e71114cfc5f92444880c0e2fab2a3e309b0e4d352e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/36919211/lowqualitypdf/%E4%B8%AD%E5%8C%BB%E5%86%85%E5%A4%96%E5%90%8C%E6%B2%BB%E6%8A%97%E5%90%88%E6%88%90%E9%85%B6%E6%8A%97%E4%BD%93%E7%BB%BC%E5%90%88%E5%BE%81%E5%90%88%E5%B9%B6%E8%82%BA%E9%97%B4%E8%B4%A8%E7%97%85%E5%8F%98%E4%BC%B4%E6%B0%B4%E8%82%BF1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3946,7 +3946,7 @@
     "publisher": "现代中医临床",
     "body_sha256": "39e6f82b719bdf7230dae4df254124cc2b8e26551b4c6fa756b675c0b0eab56e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39383006/lowqualitypdf/%E7%8E%8B%E4%B9%A6%E8%87%A3%E6%95%99%E6%8E%88%E6%B2%BB%E7%96%97%E8%83%83%E9%A3%9F%E7%AE%A1%E5%8F%8D%E6%B5%81%E6%80%A7%E5%92%B3%E5%97%BD%E7%BB%8F%E9%AA%8C%E6%92%B7%E8%8B%B1.pdf",
+    "url": "https://doi.org/10.3969/j.issn.2095-6606.2022.01.006",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3955,7 +3955,7 @@
     "publisher": "中国中医基础医学杂志",
     "body_sha256": "e926b8efe9a0a4abd300508e35bdc8de0f6aacf1f67601ea115f65c5875b5e4e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39383658/lowqualitypdf/%E5%9F%BA%E4%BA%8E%E2%80%9C%E9%98%B3%E5%8C%96%E6%B0%94%EF%BC%8C%E9%98%B4%E6%88%90%E5%BD%A2%E2%80%9D%E8%AE%BA%E6%89%B6%E9%98%B3%E6%B4%BB%E8%A1%80%E6%B3%95%E5%9C%A8%E5%86%A0%E5%BF%83%E7%97%85%E7%9A%84%E8%BF%90%E7%94%A8.pdf",
+    "url": "https://doi.org/10.19945/j.cnki.issn.1006-3250.20220224.001",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3964,7 +3964,7 @@
     "publisher": "辽宁中医杂志",
     "body_sha256": "24cf6a19523bcf20f62270566285eb875c6fc1064bb380a642186f4e1da7e207",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39383797/lowqualitypdf/%E5%BC%A0%E7%AB%8B%E5%B1%B1%E8%BF%90%E7%94%A8%E9%A9%B1%E9%A3%8E%E4%B8%80%E5%AD%97%E6%95%A3%E6%B2%BB%E7%96%97%E8%BF%87%E6%95%8F%E6%80%A7%E9%BC%BB%E7%82%8E%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.13192/j.issn.1000-1719.2022.06.008",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3973,7 +3973,7 @@
     "publisher": "中医药学报",
     "body_sha256": "57cd8e283125037a8bfed97ae606d190fe4d20ab0c8a0160af5dcbcbd65e80e6",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39383813/lowqualitypdf/WU%20Shentao%27s%20Experience%20in%20Treating%20PDPN%20from%20Cold-Poison.pdf",
+    "url": "https://doi.org/10.19664/j.cnki.1002-2392.220138",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3982,7 +3982,7 @@
     "publisher": "中医药学报",
     "body_sha256": "d196a238b68a4c6e5d1f987c72a85a87499d6704c3fc61e83737ece26c84621d",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39384110/lowqualitypdf/%E4%BB%9D%E5%B0%8F%E6%9E%97%E6%95%99%E6%8E%88%E4%BB%8E%E7%BB%9C%E7%97%85%E8%AE%BA%E6%B2%BB%E7%B3%96%E5%B0%BF%E7%97%85%E5%91%A8%E5%9B%B4%E7%A5%9E%E7%BB%8F%E7%97%85%E5%8F%98.pdf",
+    "url": "https://doi.org/10.19664/j.cnki.1002-2392.220178",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -3991,7 +3991,7 @@
     "publisher": "辽宁中医药大学学报",
     "body_sha256": "c9a6d542e281f2a4ce28823da06fdd9aed8437c06575164396f58359fad5679d",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39729755/lowqualitypdf/%E5%86%A0%E5%BF%83%E7%97%85%E6%8A%91%E9%83%81%E7%97%87%E4%BB%8E%E4%BA%94%E8%84%8F%E8%AE%BA%E6%B2%BB.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4000,7 +4000,7 @@
     "publisher": "辽宁中医杂志",
     "body_sha256": "c78b80bf30d7850fa3911a3c8416be12dff7733ffcdbdb3b1c59a13058a09779",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/39789232/lowqualitypdf/%E5%BD%93%E5%BD%92%E5%9B%9B%E9%80%86%E6%B1%A4%E6%B2%BB%E7%96%97%E5%BF%83%E8%A1%B0%E7%9A%84%E4%B8%B4%E5%BA%8A%E9%AA%8C%E6%A1%88.pdf",
+    "url": "https://doi.org/10.13192/j.issn.1000-1719.2021.05.013",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4009,7 +4009,7 @@
     "publisher": "中国民间疗法",
     "body_sha256": "d92abe7d235022a8d4a0e79cbcb9225928677815212950dcf89b851c59d7242e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/40578290/lowqualitypdf/%E7%8E%8B%E5%BF%97%E5%88%9A%E8%BF%90%E7%94%A8%E4%B9%8C%E6%A2%85%E4%B8%B8%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.19621/j.cnki.11-3555/r.2021.0144",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4018,7 +4018,7 @@
     "publisher": "光明中医",
     "body_sha256": "0116cbd4b4aa9ac89c89c0a6c6e33a6aaf3de448568dd4b984af674210aa21ca",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/40578656/lowqualitypdf/%E6%9D%8E%E7%90%A6%E6%95%99%E6%8E%88%E8%BF%90%E7%94%A8%E5%B0%8F%E6%9F%B4%E8%83%A1%E6%B1%A4%E8%BE%A8%E6%B2%BB%E8%82%BF%E7%98%A4%E7%9B%B8%E5%85%B3%E5%B9%B6%E5%8F%91%E7%97%87%E4%B8%BE%E9%9A%85.pdf",
+    "url": "https://doi.org/10.3969/j.issn.1003-8914.2021.10.019",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4027,7 +4027,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "d264936e6517049df948583a3136b5c784d4788257835cd7b9d8ce8f871a43f1",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/40662170/lowqualitypdf/%E4%BB%8E%E2%80%9C%E5%8E%A5%E9%98%B4%E2%80%9D%E8%AE%BA%E6%B2%BB%E5%A4%B4%E7%97%9B%E5%85%B1%E7%97%85%E5%B9%BF%E6%B3%9B%E6%80%A7%E7%84%A6%E8%99%91%E9%AA%8C%E6%A1%881%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4036,7 +4036,7 @@
     "publisher": "世界中医药",
     "body_sha256": "70f10812b21368b7aa5694e3f1f3938b11bc3da0e8c11a0a9a031bd4b495cde8",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/41061103/lowqualitypdf/%E7%B3%96%E5%B0%BF%E7%97%85%E7%A5%9E%E7%BB%8F%E7%97%85%E5%8F%98%E5%85%AD%E7%BB%8F%E8%BE%A8%E8%AF%81%E8%AE%BA%E6%B2%BB%E6%80%9D%E8%B7%AF%E4%B8%8E%E6%96%B9%E6%B3%95.pdf",
+    "url": "https://doi.org/10.3969/j.issn.1673-7202.2021.05.009",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4045,7 +4045,7 @@
     "publisher": "中医杂志",
     "body_sha256": "a8780850c1b82bf63046d8ba0ff874c81f78d8257fad8383908d1957c5ff0cd6",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/41061105/lowqualitypdf/%E5%BC%A0%E5%BF%97%E8%BF%9C%E5%BA%94%E7%94%A8%E6%9F%B4%E8%83%A1%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.13288/j.11-2166/r.2021.05.005",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4054,7 +4054,7 @@
     "publisher": "山东中医杂志",
     "body_sha256": "6ddd3d807af71a50cadb3f7c94e507e4ba0239e09a3e0babf86cb45431d02b8d",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/41062144/lowqualitypdf/%E5%9B%BD%E5%8C%BB%E5%A4%A7%E5%B8%88%E5%BC%A0%E5%BF%97%E8%BF%9C%E5%B7%A7%E7%94%A8%E7%82%99%E7%94%98%E8%8D%89%E6%B1%A4%E9%AA%8C%E6%A1%88%E4%BE%8B%E6%9E%90.pdf",
+    "url": "https://doi.org/10.16295/j.cnki.0257-358x.2021.08.018",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4063,7 +4063,7 @@
     "publisher": "山东中医杂志",
     "body_sha256": "9f6ccd0d194bed58d856600971b3fbf8b000985482d18cd9ee60d66933382dc5",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/41062155/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://doi.org/10.16295/j.cnki.0257-358x.2021.08.019",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4072,7 +4072,7 @@
     "publisher": "山东中医杂志",
     "body_sha256": "484616f7b2e9caa51f999eeb190e26d95f7ab5d84284c49561b9c8fedc1aefbb",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/41063464/lowqualitypdf/%E5%9F%BA%E4%BA%8E%E7%BB%8F%E6%96%B9%E9%85%8D%E4%BC%8D%E8%A7%84%E5%BE%8B%E6%8E%A2%E8%AE%A8%E8%A2%81%E7%BA%A2%E9%9C%9E%E9%87%91%E7%9F%B3%E7%B1%BB%E8%8D%AF%E7%89%A9%E4%B9%8B%E5%A6%99%E7%94%A8.pdf",
+    "url": "https://doi.org/10.16295/j.cnki.0257-358x.2021.12.012",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4081,7 +4081,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "1832e7a14ce190cad61d3fbb2e4d345883a3f85170e06a18b2a369122e4b1002",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/43052778/lowqualitypdf/%E5%80%AA%E9%9D%92%E5%BA%94%E7%94%A8%E4%BA%94%E8%8B%93%E6%95%A3%E6%B2%BB%E7%96%97%E7%94%B2%E7%8A%B6%E8%85%BA%E5%8A%9F%E8%83%BD%E5%87%8F%E9%80%80%E7%9A%84%E8%BE%A8%E6%B2%BB%E6%80%9D%E8%B7%AF.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4090,7 +4090,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "6f972548719bcfc23c839417d7920b822aba92e95e33bee315a21a445a5cbfaf",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/43053415/lowqualitypdf/%E7%94%B0%E5%BB%BA%E8%BE%89%E6%95%99%E6%8E%88%E4%BB%8E%E2%80%9C%E5%A4%AA%E5%B0%91%E4%B8%A4%E6%84%9F%E2%80%9D%E8%AE%BA%E6%B2%BB%E5%BF%83%E8%84%8F%E6%81%B6%E6%80%A7%E8%82%BF%E7%98%A4%E5%90%88%E5%B9%B6%E5%BF%83%E8%A1%B0%E9%87%8D%E7%97%87.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4099,7 +4099,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "bbdf2064c3b988fb09a9efb0404e9948706bbfdd9d585f326fcb61ab8b41cbb3",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/43200168/lowqualitypdf/%E4%B9%8C%E6%A2%85%E4%B8%B8%E5%8A%A0%E5%87%8F%E6%B2%BB%E7%96%97%E5%8E%9F%E5%8F%91%E6%80%A7%E5%A4%9A%E6%B1%97%E7%97%87%E4%B8%80%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4108,7 +4108,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "64391ec8733018bba185df85463ad1be8277b64dd727bef849a4a677a7fb7f1f",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/43394481/lowqualitypdf/%E6%B8%A9%E9%98%B3%E6%89%B6%E6%AD%A3%E6%B3%95%E6%B2%BB%E7%96%97%E6%85%A2%E6%80%A7%E9%BC%BB%E7%AA%A6%E7%82%8E%E4%B8%80%E4%BE%8B%E5%8C%BB%E6%A1%88%E6%8A%A5%E5%91%8A.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4117,7 +4117,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "39353ed84713b0948024fdfef4a161d502e6b10c6316330f45b069068da28c75",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/43820857/lowqualitypdf/%E7%82%99%E7%94%98%E8%8D%89%E6%B1%A4%E6%B2%BB%E7%96%97%E5%BF%83%E6%82%B8%E9%AA%8C%E6%A1%88%E4%B8%80%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4126,7 +4126,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "db788de56fd40250bda251bebafc1e0c82e9af541426f8d6f94a65e26050ca88",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/44861255/lowqualitypdf/%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%86%85%E5%A4%96%E5%90%88%E6%B2%BB%E7%99%A5%E7%98%95%E9%AA%8C%E6%A1%88%E5%88%86%E6%9E%901%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4135,7 +4135,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "4b9722b0e0c338977b665a08ed5f59888ee09d4d8d132cccc71672d0785527ed",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/45208665/lowqualitypdf/%E4%BB%8E%E5%8E%A5%E9%98%B4%E8%AE%BA%E6%B2%BB%E7%B1%BB%E9%A3%8E%E6%B9%BF%E5%85%B3%E8%8A%82%E7%82%8E%E9%AA%8C%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4144,7 +4144,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "95a286241dacc1a1360d30f9f6b7afe60cc2f3c58318f2ef3b448881f9c1ac2a",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/46790547/lowqualitypdf/%E4%BA%94%E8%8B%93%E6%95%A3%E5%8A%A0%E5%87%8F%E8%81%94%E5%90%88%E5%A4%96%E8%B7%AF%E6%89%8B%E6%9C%AF%E6%B2%BB%E7%96%97%E5%AE%B6%E6%97%8F%E6%80%A7%E6%B8%97%E5%87%BA%E6%80%A7%E7%8E%BB%E7%92%83%E4%BD%93%E8%A7%86%E7%BD%91%E8%86%9C%E7%97%85%E5%8F%98%E5%90%88%E5%B9%B6%E5%AD%94%E6%BA%90%E6%80%A7%E8%A7%86%E7%BD%91%E8%86%9C%E8%84%B1%E7%A6%BB%EF%BC%91%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4153,7 +4153,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "b680eefecd5d07f728591834aa0cf7afd2f6197d1889d856811af36f7e928484",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/46791960/lowqualitypdf/%E4%B8%AD%E8%A5%BF%E5%8C%BB%E7%BB%93%E5%90%88%E6%B2%BB%E7%96%97%E7%B1%B3%E5%BA%93%E5%88%A9%E5%85%B9%E7%BB%BC%E5%90%88%E5%BE%81.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4162,7 +4162,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "7130b6d7c7818db621b1e3a791717e553aa39c5cc18dc3b9e79ac6925101d788",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/48631266/lowqualitypdf/%E8%BF%90%E7%94%A8%E4%BA%8C%E5%8A%A0%E9%BE%99%E9%AA%A8%E6%B1%A4%E6%B2%BB%E7%96%97%E6%96%B0%E5%86%A0%E8%82%BA%E7%82%8E%E6%81%A2%E5%A4%8D%E6%9C%9F%E6%8C%81%E7%BB%AD%E7%9B%97%E6%B1%97%E9%AA%8C%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4171,7 +4171,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "cd5ed8127e38fa0085c6d3c22c91d6be0e64a9567bc833085444279e4f9e056c",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/48663383/lowqualitypdf/%E8%91%A3%E6%98%8C%E6%AD%A6%E4%B8%AD%E5%8C%BB%E8%8D%AF%E6%B2%BB%E7%96%97%E4%B8%8D%E6%98%8E%E5%8E%9F%E5%9B%A0%E5%8F%91%E7%83%AD%E7%97%851%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4180,7 +4180,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "4379cd0c7b2a728a72585e995fc807b38408d010ee734838ac27eb30e50393a2",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/49306333/lowqualitypdf/%E8%BF%90%E7%94%A8%E5%85%AD%E7%BB%8F%E8%BE%A8%E8%AF%81%E6%B2%BB%E7%96%97%E8%85%B9%E8%86%9C%E9%80%8F%E6%9E%90%E7%9B%B8%E5%85%B3%E6%80%A7%E8%85%B9%E8%86%9C%E7%82%8E%E4%B9%8B%E8%85%B9%E7%97%9B%E8%AF%81%E9%AA%8C%E6%A1%881%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4189,7 +4189,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "edd7390a9e51890980f453b570b0c42dc8a2da90a6c8cbc5a21db73ef229f493",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/54271109/lowqualitypdf/%E6%9F%94%E5%89%82%E5%85%BB%E9%98%B3%E6%B3%95%E6%B2%BB%E7%96%97%E4%B9%99%E8%82%9D%E5%90%8E%E8%82%9D%E7%A1%AC%E5%8C%96%E9%9A%BE%E6%B2%BB%E6%80%A7%E8%85%B9%E6%B0%B41%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4198,7 +4198,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "5cc21c5d9862e7760afa69b06d8a41f4559a7269e96f9c8e10814ac3051fb691",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/55068336/lowqualitypdf/%E6%9F%B4%E8%83%A1%E6%A1%82%E6%9E%9D%E6%B1%A4%E5%90%88%E7%94%98%E9%BA%A6%E5%A4%A7%E6%9E%A3%E6%B1%A4%E5%8A%A0%E5%87%8F%E6%B2%BB%E7%96%97%E8%82%9D%E9%83%81%E6%B0%94%E6%BB%9E%E5%9E%8B%E5%8F%8C%E7%9B%B8%E6%83%85%E6%84%9F%E9%9A%9C%E7%A2%8D1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4207,7 +4207,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "176cbcdd4fdd5b56a46d3566e9d3f405b310443d6b92da66e74a09cc8ceb878d",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/55068402/lowqualitypdf/%E5%BC%A0%E5%96%9C%E5%A5%8E%E8%BE%A8%E6%B2%BB%E5%A6%8A%E5%A8%A0%E5%90%88%E5%B9%B6%E8%82%BE%E7%BB%93%E7%9F%B3%E7%97%85%E4%BE%8B%E6%8A%A5%E5%91%8A.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4216,7 +4216,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "b6a4869c30f9f2a2268b2819a1c66128df5068a42061b9bc7a88b9e6f63a5af8",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/56194393/lowqualitypdf/A%20Case%20of%20Frequent%20Premature%20Ventricular%20Beat%20After%20COVID-19%20was%20Treated%20by%20Combination%20of%20Acupuncture%20and%20Medicine.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4225,7 +4225,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "e3a61670ae04bc9cea31e1bba14c9a5aec79b83bc10acb9d89cad6699ec6a445",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/57557149/lowqualitypdf/%E4%B9%8C%E6%A2%85%E4%B8%B8%E8%B5%B7%E6%B2%89%E7%96%B4%E6%AD%A2%E9%A1%BD%E6%B3%BB%EF%BC%8C%E9%BB%84%E8%BF%9E%E4%B9%8B%E7%94%A8%E9%87%8F%E8%B4%B5%E4%B9%8E%E7%B2%BE%E4%B8%80.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4234,7 +4234,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "2971dac0885f8b9b1af597d7ab9d2a98b3c97f9284f2bc198cfd0a34f34167ff",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/68461860/lowqualitypdf/%E4%BB%A5%E5%B0%91%E9%98%B3%E4%B8%BA%E6%9E%A2%E8%BE%A8%E6%B2%BB%E5%84%BF%E7%AB%A5%E6%8A%BD%E5%8A%A8%E9%9A%9C%E7%A2%8D1%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4243,7 +4243,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "5286c922a0de4684819a1772c540b215207bbf392e40a6eff7be3cbb0f4e9aba",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/68481823/lowqualitypdf/ZHU%20Aisong%27s%20Case%20of%20Treating%20Eczema.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4252,7 +4252,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "23df2fdeff2542b21060c400b25de5ee2195468e56a080f7d6b31d4ce726aaa2",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/70117161/lowqualitypdf/%E4%B8%AD%E8%A5%BF%E5%8C%BB%E7%BB%93%E5%90%88%E6%B2%BB%E7%96%97%E5%BF%83%E5%8C%85%E7%A7%AF%E6%B6%B21%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4261,7 +4261,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "e647edaff6b4c34689e784b00496eaeb0b745ae23604ea2781de89a3c11bd52d",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/73262291/lowqualitypdf/%E6%A1%82%E6%9E%9D%E8%8C%AF%E8%8B%93%E4%B8%B8%E5%8C%96%E8%A3%81%E6%B2%BB%E7%96%97%E5%8E%9F%E5%8F%91%E6%80%A7%E7%9A%AE%E8%82%A4%E6%B7%80%E7%B2%89%E6%A0%B7%E5%8F%981%E4%BE%8B.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4270,7 +4270,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "97d3778178fde2018157a68d693b52b24019d9cb48881ee3aa378a7db3e3372c",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/73310859/lowqualitypdf/%E4%B8%AD%E5%8C%BB%E8%8D%AF%E8%81%94%E5%90%88%E8%BF%90%E5%8A%A8%E7%96%97%E6%B3%95%E6%B2%BB%E7%96%97%E5%84%BF%E7%AB%A5%E5%A4%9A%E5%8A%A8%E7%97%87%E7%97%85%E4%BE%8B%E6%8A%A5%E5%91%8A.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4279,7 +4279,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "3d9c8059bf57aa75b6586a98533cf26a1d94c3d7910a8cc3b2b8431bfa519f58",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/74677895/lowqualitypdf/%E8%B0%B7%E6%9D%BE%E8%BF%90%E7%94%A8%E7%BB%8F%E6%96%B9%E5%90%B4%E8%8C%B1%E8%90%B8%E6%B1%A4%E8%BE%A8%E6%B2%BB%E7%99%AB%E7%97%AB%E9%AA%8C%E6%A1%881%E5%88%99.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4288,7 +4288,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "31c3d4ba4aacbfaf60ed7aff22f2d58b0d2fa53aac7c7dcac15b8984f345bd7e",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/76998267/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4297,7 +4297,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "3e96c0fa841985eb5451cb42cf276ae3d43ea034f86bf542fe65460cf88bdb24",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/76998505/lowqualitypdf/%E7%94%98%E8%8D%89%E6%B3%BB%E5%BF%83%E6%B1%A4%E6%B2%BB%E7%96%97%E4%BB%A5%E9%A1%BD%E5%9B%BA%E4%B8%A5%E9%87%8D%E7%B2%98%E8%86%9C%E6%8D%9F%E5%AE%B3%E4%B8%BA%E4%B8%BB%E8%A6%81%E8%A1%A8%E7%8E%B0%E7%9A%84%E5%A4%A9%E7%96%B1%E7%96%AE.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4306,7 +4306,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "0591d87d36f7d3c94eaf744fed198a608f699e16cefb65a828cdf1dbef7ca860",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/77794232/lowqualitypdf/%E6%9A%82%E6%97%A0%E6%A0%87%E9%A2%98.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4315,7 +4315,7 @@
     "publisher": "中国中医药临床案例成果库",
     "body_sha256": "77ea9298f5419e63be8eec9b1812f9e76ec22f966de4cb3beb6ad80dd4c6e3e4",
     "rights_id": "cccl",
-    "url": "https://cccl-tcm.cacm.org.cn/rc-pub/front/front-article/download/85725928/lowqualitypdf/%E9%9B%B7%E6%A0%B9%E5%B9%B3%E8%BF%90%E7%94%A8%E8%8A%AA%E5%9C%B0%E5%9B%BA%E8%82%BE%E6%96%B9%E4%B8%8E%E6%A1%82%E6%9E%9D%E8%8C%AF%E8%8B%93%E4%B8%B8%E5%90%88%E6%96%B9%E6%B2%BB%E7%96%97%E6%B6%88%E6%B8%B4%E7%97%85%E8%82%BE%E7%97%85%E9%AA%8C%E6%A1%88.pdf",
+    "url": "https://cccl-tcm.cacm.org.cn/zh/",
     "policy": "https://www.cacm.org.cn/2022/02/15/17031/"
   },
   {
@@ -4796,7 +4796,7 @@
     "sha256": "3edd7146fd9bd38f85d6a5a60a8dbfd5916d96171d8e6443b6459ab662c6e8d9",
     "body_sha256": "3c72b9041d943567bc8735b974fdb50d7d0cd0fd6a9479e1f348c3f23b13a7d1",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/21964313/lowqualitypdf/%E8%BF%90%E7%94%A8%E7%BB%8F%E6%96%B9%E4%BD%93%E8%B4%A8%E5%AD%A6%E8%AF%B4%E8%AF%8A%E6%B2%BB%E5%B0%8F%E5%84%BF%E5%92%B3%E5%97%BD%E4%BD%93%E4%BC%9A.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2021.2004064",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4809,7 +4809,7 @@
     "sha256": "48d2806c84d76cba471980de880cb881495574a0d167a3e89affaf47b5d316a7",
     "body_sha256": "18fbbf45817b1bd266351e063a7fdb8d060a2ecc6df099111d81499ef3dc5a9b",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/21964585/lowqualitypdf/%E6%B1%97%E8%AF%81%E7%9A%84%E7%BB%8F%E6%96%B9%E6%B2%BB%E9%AA%8C%E4%B8%8E%E4%BD%93%E4%BC%9A.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2021.2009030",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4822,7 +4822,7 @@
     "sha256": "fc94982a2f19c95795b78266b7bacf9a4e387a91c85b4fe2d4a788b8509ed4ab",
     "body_sha256": "b678b6b829811c0e21559a63764e49d9c7a317d3408a04eaedc7da8f23b5d08d",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/21966652/lowqualitypdf/%E9%BB%84%E7%85%8C%E8%BF%90%E7%94%A8%E2%80%9C%E6%96%B9-%E7%97%85-%E4%BA%BA%E2%80%9D%E4%B8%B4%E8%AF%81%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%BC%8F%E6%B2%BB%E7%96%97%E6%85%A2%E6%80%A7%E8%8D%A8%E9%BA%BB%E7%96%B9%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2021.2009068",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4835,7 +4835,7 @@
     "sha256": "37f8b35a7268f7b98d33dca36b407db5092edc48f2db748b7d8532f1310d2788",
     "body_sha256": "fce9b6dfacc9436ac3c8a4bdc2c262059861cda0852a7691206a920c3c237248",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/23197485/lowqualitypdf/%E6%A1%82%E6%9E%9D%E8%8C%AF%E8%8B%93%E4%B8%B8%E5%90%88%E6%96%B9%E8%BE%A8%E6%B2%BB%E5%86%85%E4%BC%A4%E6%9D%82%E7%97%85%E9%AA%8C%E6%A1%88%E4%B8%BE%E9%9A%85.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2022.2010086",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4848,7 +4848,7 @@
     "sha256": "eed69f283e11322d189fb295494ff9122d19ffda7857ba0f815e1885bbba6d63",
     "body_sha256": "315f5dd6798ce1d7f9a1c02e4eceaed3d4d5111c27968ad1dbaf36eefa1d0a91",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/28977990/lowqualitypdf/%E8%BF%90%E7%94%A8%E7%BB%8F%E6%96%B9%E8%BE%A8%E6%B2%BB%E5%9B%B4%E7%BB%9D%E7%BB%8F%E6%9C%9F%E7%BB%BC%E5%90%88%E5%BE%81%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2021.2012038",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4861,7 +4861,7 @@
     "sha256": "e0f88bd6af81aacca8d0750d6827c859172e3603efd0b728e69c68698dc3a806",
     "body_sha256": "172ea303f026e7d928d34c00363351f7d32b5a01421d84938b20f059e4bffd55",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/29516643/lowqualitypdf/Clinical%20experience%20of%20Major%20Bupleurum%20Decoction%20for%20the%20treatment%20of%20obstinate%20insomnia.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2015.12.008",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4874,7 +4874,7 @@
     "sha256": "068bbfdf67c42ebbd0b3abcc4c5f1b3447d4ab4ed92a954334e3b09ea8a17b58",
     "body_sha256": "46b9bf6b8bca10fb9503b4759f746464e25a5ae33c9e48212affca7744961547",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/29518245/lowqualitypdf/%E5%86%AF%E4%B8%96%E7%BA%B6%E8%BF%90%E7%94%A8%E8%82%BE%E7%9D%80%E6%B1%A4%E4%B8%B4%E5%BA%8A%E7%BB%8F%E9%AA%8C.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2016.04.008",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
@@ -4887,7 +4887,7 @@
     "sha256": "31c40da79bd51f680a8a80011f18cd971a5c4ce612dbd9e2dbbbfda1f3cc6a87",
     "body_sha256": "8b4eede4bd290d6860d335659694d4d4ab07f918c0b7237fac95d13047727b97",
     "rights_id": "shzyyzz",
-    "url": "https://shzyyzz.shzyyzz.com/rc-pub/front/front-article/download/29521386/lowqualitypdf/%E5%B0%8F%E6%9F%B4%E8%83%A1%E6%B1%A4%E6%B2%BB%E7%96%97%E6%84%9F%E5%86%92%E7%9A%84%E4%B8%B4%E5%BA%8A%E8%BF%90%E7%94%A8.pdf",
+    "url": "https://doi.org/10.16305/j.1007-1334.2016.12.008",
     "license": "CC BY-NC-ND 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "policy": "https://shzyyzz.shzyyzz.com/zh/info/8150/"
