@@ -1,0 +1,130 @@
+{
+  "version": "0.6.0",
+  "counts": {
+    "items": 224,
+    "documents": 134,
+    "families": 163,
+    "split": {
+      "holdout": 118,
+      "dev": 18,
+      "test": 88
+    },
+    "skill": {
+      "辨析": 76,
+      "应用": 60,
+      "理解": 44,
+      "推理": 44
+    }
+  },
+  "first_attempts": {
+    "test": {
+      "arithmetic": {
+        "n": 88,
+        "hits": 2,
+        "exact": 0.022727272727272728,
+        "literal_hits": 2,
+        "answered": 6,
+        "coverage": 0.06818181818181818,
+        "selective": 0.3333333333333333,
+        "abstain": 82,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "abstain": {
+        "n": 88,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 0,
+        "coverage": 0.0,
+        "selective": null,
+        "abstain": 88,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "copy": {
+        "n": 88,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 86,
+        "coverage": 0.9772727272727273,
+        "selective": 0.0,
+        "abstain": 2,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "nearest": {
+        "n": 88,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 88,
+        "coverage": 1.0,
+        "selective": 0.0,
+        "abstain": 0,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      }
+    },
+    "holdout": {
+      "arithmetic": {
+        "n": 118,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 4,
+        "coverage": 0.03389830508474576,
+        "selective": 0.0,
+        "abstain": 114,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "abstain": {
+        "n": 118,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 0,
+        "coverage": 0.0,
+        "selective": null,
+        "abstain": 118,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "copy": {
+        "n": 118,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 99,
+        "coverage": 0.8389830508474576,
+        "selective": 0.0,
+        "abstain": 19,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      },
+      "nearest": {
+        "n": 118,
+        "hits": 0,
+        "exact": 0.0,
+        "literal_hits": 0,
+        "answered": 118,
+        "coverage": 1.0,
+        "selective": 0.0,
+        "abstain": 0,
+        "invalid": 0,
+        "errors": 0,
+        "missing": 0
+      }
+    }
+  },
+  "source_report_sha256": "767834325244a50009a7106d83f8df675577b908159e5c97f86cfcd636a66896"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "five-arts/public-1",
+  "name": "中医医案 AI 基准集",
+  "source_version": "实测 0.8.0 / 知识 0.6.0",
+  "assessments": [
+    {
+      "task": "practice",
+      "version": "0.8.0",
+      "study_count": 738,
+      "groups": 310,
+      "splits": {
+        "holdout": 348,
+        "test": 349,
+        "dev": 41
+      },
+      "distributed_questions": 25,
+      "public_replay": 25,
+      "replay_kind": "set",
+      "unit": "医案，按医家或共同署名关系分组",
+      "limitations": "公开文献回顾卷取自原版来源留出题。已经公开，后续独立盲测应整篇排除。"
+    },
+    {
+      "task": "knowledge",
+      "version": "0.6.0",
+      "study_count": 224,
+      "groups": 163,
+      "splits": {
+        "holdout": 118,
+        "dev": 18,
+        "test": 88
+      },
+      "distributed_questions": 18,
+      "public_replay": 18,
+      "replay_kind": "slots",
+      "unit": "题，按文献家族分组",
+      "limitations": "仅在公开回放卷提供原知识开发集题面和逐格匹配表。"
+    }
+  ],
+  "sha256": {
+    "data/knowledge/bibliography.json": "8eda0d41f70613d1f43457d635ac5a30afa159960bf51534253016ddc16d6a8d",
+    "data/knowledge/practice-key.json": "a790099331b3a340aa43a76d7fc246514ad0888a50898e81d593dd08953e235b",
+    "data/knowledge/questions.jsonl": "46683dd2cb116ad6b852e643b89dfe79a5fef032707f44d7c3655db15deb9a50",
+    "data/knowledge/report.json": "b4192229281bfee84cff0b3abe59239385843fc1e4cb3f9abf22d7c826bbecf8",
+    "data/knowledge/京都大学图像署名.md": "326a61897bcedb03baf20c730fd26f1a727ed08daf2bfce64bf057e6469d3666",
+    "data/knowledge/日本国立国会图书馆书目署名.md": "36fc2ec8403022d7a201c9d2f49a7ee02fa7b9501d8db8f6d7055c58dcf77489",
+    "data/practice/bibliography.json": "8cfda7d0297ec7e06917a230b36e4a618aebb6d3393947ae61104a5e16bf2567",
+    "data/practice/credits.json": "1937803fae45f0edee731e497b203997fc24c16ead6793fc936f71947b5bcdb6",
+    "data/practice/practice-key.json": "70c1439227e3d6a0f1b7b9c79413fdc1519d19e2b45153a3dfebe48d709b660e",
+    "data/practice/questions.jsonl": "3519f0d110f36672054f95a8b3991d2721b31018371f31f909049212b566c9b9",
+    "data/practice/report.json": "3170034b8888fe273039d924be0377e39064e9c53dc3de369f103ae3122201e0"
+  }
+}
