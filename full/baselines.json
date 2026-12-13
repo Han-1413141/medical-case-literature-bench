@@ -1,0 +1,497 @@
+{
+  "version": "1.0.0",
+  "protocol": "only development-set mode and explicit abstentions, no LLM or patient experiment",
+  "question_sha256": "d2662d6d910ef3be5b7b827a543adb1914646e8eeed8aec715a74de65682652e",
+  "tracks": {
+    "practice": {
+      "test": {
+        "mode": {
+          "all": {
+            "n": 349,
+            "hits": 11,
+            "literal_hits": 11,
+            "exact": 0.03151862464183381,
+            "coverage": 1.0,
+            "conditional": 0.03151862464183381,
+            "groups": 106,
+            "group_macro": 0.023550349022047137,
+            "answered": 349,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 349,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 106,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 349,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "holdout": {
+        "mode": {
+          "all": {
+            "n": 348,
+            "hits": 9,
+            "literal_hits": 9,
+            "exact": 0.02586206896551724,
+            "coverage": 1.0,
+            "conditional": 0.02586206896551724,
+            "groups": 186,
+            "group_macro": 0.03781362007168459,
+            "answered": 348,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 348,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 186,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 348,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "formulas": {
+      "test": {
+        "mode": {
+          "all": {
+            "n": 34,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 19,
+            "group_macro": 0.0,
+            "answered": 34,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 34,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 19,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 34,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "holdout": {
+        "mode": {
+          "all": {
+            "n": 23,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 17,
+            "group_macro": 0.0,
+            "answered": 23,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 23,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 17,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 23,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "diagnosis": {
+      "test": {
+        "mode": {
+          "all": {
+            "n": 51,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 45,
+            "group_macro": 0.0,
+            "answered": 51,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "primary": {
+            "n": 43,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 40,
+            "group_macro": 0.0,
+            "answered": 43,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "author_only": {
+            "n": 8,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 6,
+            "group_macro": 0.0,
+            "answered": 8,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 51,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 45,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 51,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "primary": {
+            "n": 43,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 40,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 43,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "author_only": {
+            "n": 8,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 6,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 8,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "holdout": {
+        "mode": {
+          "all": {
+            "n": 34,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 33,
+            "group_macro": 0.0,
+            "answered": 34,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "primary": {
+            "n": 33,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "answered": 33,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "author_only": {
+            "n": 1,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 1,
+            "group_macro": 0.0,
+            "answered": 1,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 34,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 33,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 34,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "primary": {
+            "n": 33,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 32,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 33,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          },
+          "author_only": {
+            "n": 1,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 1,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 1,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "classics": {
+      "test": {
+        "mode": {
+          "all": {
+            "n": 88,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 59,
+            "group_macro": 0.0,
+            "answered": 88,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 88,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 59,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 88,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "holdout": {
+        "mode": {
+          "all": {
+            "n": 118,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 91,
+            "group_macro": 0.0,
+            "answered": 118,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 118,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 91,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 118,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "knowledge": {
+      "test": {
+        "mode": {
+          "all": {
+            "n": 27,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 23,
+            "group_macro": 0.0,
+            "answered": 27,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 27,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 23,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 27,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "holdout": {
+        "mode": {
+          "all": {
+            "n": 40,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 1.0,
+            "conditional": 0.0,
+            "groups": 6,
+            "group_macro": 0.0,
+            "answered": 40,
+            "abstain": 0,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        },
+        "abstain": {
+          "all": {
+            "n": 40,
+            "hits": 0,
+            "literal_hits": 0,
+            "exact": 0.0,
+            "coverage": 0.0,
+            "conditional": null,
+            "groups": 6,
+            "group_macro": 0.0,
+            "answered": 0,
+            "abstain": 40,
+            "missing": 0,
+            "error": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -28,7 +28,11 @@ def check_files():
 
 if __name__ == "__main__":
     meta = check_files()
-    print(meta["name"])
+    report = read(DATA.parent / "full/manifest.json")
+    print(meta["name"], "完整版公开题面与独立答案", report["items"])
+    for task in report["assessments"]:
+        print(" ", task["task"], task["items"], "独立分组", task["groups"])
+    print("以下是原先的经方和医籍示例，已计入完整版。")
     for row in meta["assessments"]:
         print("实测" if row["task"] == "practice" else "知识", row["version"])
         print("  研究版", row["study_count"], row["unit"], "独立分组", row["groups"])

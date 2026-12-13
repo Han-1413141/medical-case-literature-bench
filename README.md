@@ -2,7 +2,7 @@
 
 **完整版已公开，共 1,198 题。** 900 条实测记录与 298 道知识题分成五卷，分别评分。原来的 68 道示例已在完整版中，不能重复计算。
 
-[下载全部题面 JSONL](https://raw.githubusercontent.com/Han-1413141/tcm-case-bench/main/full/questions.jsonl) · [独立答案](full/answers.jsonl) · [逐题依据](full/evidence.jsonl) · [五卷说明](full/README.md) · [资料目录](full/bibliography.jsonl)
+[**下载 1,198 题完整 ZIP**](https://github.com/Han-1413141/tcm-case-bench/raw/refs/heads/main/downloads/tcm-case-bench-1198.zip) · [仅下载题面 JSONL](https://raw.githubusercontent.com/Han-1413141/tcm-case-bench/main/full/questions.jsonl) · [独立答案](full/answers.jsonl) · [逐题依据](full/evidence.jsonl) · [五卷说明](full/README.md) · [资料目录](full/bibliography.jsonl)
 
 | 任务 | 开发 | 主测 | 来源留出 | 已公开 |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,6 +13,19 @@
 | 现代医学知识 knowledge | 7 | 27 | 40 | **74 题** |
 
 本基准仅供文献研究。病例只要求复现公开记录中医家当时的选择或原刊判断，得分不能用来评估疗效或指导个人诊疗。独立测试时每次只发送一题的 `prompt`，不要给模型目录、答案或其他题目。题面和标准答案现已公开，使用时应注明可能存在训练语料重合。
+
+## 试跑完整版
+
+下载 ZIP 并解压，在包含 `full` 文件夹的目录使用 Python 3.11 或以上版本。无需联网。
+
+```sh
+python -X utf8 full/score.py check
+python -X utf8 full/score.py draw practice test local/quiz.jsonl
+python -X utf8 full/score.py baseline practice test local/mode.jsonl
+python -X utf8 full/score.py score practice test local/mode.jsonl --out local/result
+```
+
+[五卷的题号、作答格式与评分规则](full/README.md) · [程序对照](full/baselines.json) · [下载包校验值](downloads/SHA256.txt)
 
 ## 从一例开始
 
